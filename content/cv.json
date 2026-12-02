@@ -31,12 +31,12 @@
       "en": "In my bachelor's thesis I studied how changing the game engine affected the user experience of Counter-Strike. In my master's studies I focus on software modelling, user experience design and responsible information systems development."
     },
     {
-      "fi": "Olen käyttänyt tekoälytyökaluja opinnoissani niiden alkuajoista asti.",
-      "en": "I have used AI tools in my studies since their early days."
+      "fi": "Olen käyttänyt tekoälytyökaluja opintojeni tukena siitä lähtien, kun ne tulivat laajasti saataville. Siksi kutsun itseäni AI-natiiviksi. Tiedän kuitenkin, että tekoäly on vain työkalu: sen hyödyt riippuvat käyttäjän osaamisesta ja kyvystä arvioida tuloksia kriittisesti.",
+      "en": "I have used AI tools to support my studies ever since they became widely available, which is why I call myself AI-native. I also know that AI is only as effective as the person using it, so I always evaluate its output critically."
     },
     {
-      "fi": "Haen kesätyötä tai harjoittelua ohjelmistokehityksen tehtävistä kesäksi 2027. TODO: mitkä roolityypit (esim. web-kehitys, testaus, backend, data ja tekoäly)?",
-      "en": "I am looking for a summer job or internship in software development for summer 2027. TODO: which role types (e.g. web development, testing, backend, data and AI)?"
+      "fi": "Haen kesätyötä tai harjoittelua kesäksi 2027 web- ja backend-kehityksen, testauksen, datan ja tekoälyn tai käyttäjäkokemuksen suunnittelun (UX) tehtävistä.",
+      "en": "I am looking for a summer job or internship for summer 2027 in web or backend development, testing, data and AI, or user experience (UX) design."
     }
   ],
 
@@ -47,12 +47,11 @@
         "fi": "Turnausjärjestelmä kyykkäturnausten järjestäjille ja osallistujille.",
         "en": "A tournament system for organisers and players of kyykkä tournaments."
       },
-      "role": { "fi": "TODO: oma roolini projektissa", "en": "TODO: my role in the project" },
-      "tags": [],
-      "tagsTodo": { "fi": "TODO: teknologiat", "en": "TODO: technologies" },
-      "outcome": { "fi": "TODO: tulos tai mitä opin", "en": "TODO: result or what I learned" },
-      "link": null,
-      "linkTodo": { "fi": "TODO: linkki (kyykka.app ei vastannut tarkistuksessa)", "en": "TODO: link (kyykka.app did not respond when checked)" }
+      "role": { "fi": "Suunnittelin ja toteutin koko järjestelmän yksin.", "en": "I designed and built the whole system on my own." },
+      "tags": ["Python", "TypeScript", "Docker", "Azure (Bicep)"],
+      "outcome": { "fi": "Kehitys on käynnissä.", "en": "Development is in progress." },
+      "link": { "url": "https://github.com/Polytekninen-Willimiesklubi/kyykka-app", "label": "github.com/Polytekninen-Willimiesklubi/kyykka-app" },
+      "linkLabel": { "fi": "Katso koodi GitHubissa", "en": "View the code on GitHub" }
     },
     {
       "name": {
@@ -64,9 +63,11 @@
         "en": "I studied how Counter-Strike's move to a new game engine affected the players' user experience."
       },
       "role": { "fi": "Tekijä, LUT-yliopisto 2025", "en": "Author, LUT University 2025" },
-      "tags": ["UX"],
-      "tagsTodo": { "fi": "TODO: menetelmä", "en": "TODO: method" },
-      "outcome": { "fi": "TODO: keskeinen tulos", "en": "TODO: key finding" },
+      "tags": ["UX", { "fi": "kyselytutkimus", "en": "survey research" }],
+      "outcome": {
+        "fi": "Pelimoottorin vaihto Source 2:een muutti pelin tuntumaa merkittävästi, mutta tekninen kehitys ei automaattisesti parantanut käyttäjäkokemusta, koska pelaajien odotukset ja tottumukset vaikuttavat kokemukseen vahvasti.",
+        "en": "Moving to the Source 2 engine changed the feel of the game significantly, but technical progress did not automatically improve the user experience, because players' expectations and habits strongly shape how they experience the game."
+      },
       "link": { "url": "https://urn.fi/URN:NBN:fi-fe2025081883123", "label": "urn.fi/URN:NBN:fi-fe2025081883123" },
       "linkLabel": { "fi": "Lue työ", "en": "Read the thesis (in Finnish)" }
     }
@@ -87,8 +88,7 @@
       "org": { "fi": "LUT-yliopisto", "en": "LUT University" },
       "period": { "fi": "2023 – 2025", "en": "2023 – 2025" },
       "details": [
-        { "fi": "180 op, valmistunut.", "en": "180 ECTS, graduated." },
-        { "fi": "Kandidaatintyö valmistui 8/2025 (ks. Projektit).", "en": "Bachelor's thesis completed in August 2025 (see Projects)." }
+        { "fi": "180 op. Kandidaatintyö valmistui 8/2025 (ks. Projektit).", "en": "180 ECTS. Bachelor's thesis completed in August 2025 (see Projects)." }
       ]
     },
     {
@@ -180,13 +180,11 @@
   "skills": [
     {
       "label": { "fi": "Ohjelmointikielet", "en": "Programming languages" },
-      "items": ["HTML", "CSS", "JavaScript"],
-      "todo": { "fi": "TODO: lisää kielet, joita käytät oikeasti", "en": "TODO: add the languages you actually use" }
+      "items": ["Python", "TypeScript", "Java", "JavaScript", "SQL", "HTML", "CSS", "C", "Rust"]
     },
     {
       "label": { "fi": "Teknologiat ja työkalut", "en": "Technologies and tools" },
-      "items": ["Git", "GitHub"],
-      "todo": { "fi": "TODO: lisää kirjastot ja työkalut", "en": "TODO: add frameworks and tools" }
+      "items": ["React", "Node.js", "Docker", "Azure (Bicep)", "Git", "GitHub", "VS Code", { "fi": "tekoälyavustajat", "en": "AI coding assistants" }]
     },
     {
       "label": { "fi": "Menetelmät", "en": "Methods" },

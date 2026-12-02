@@ -107,7 +107,7 @@ ${indent(body, 2)}
   const profile = section('profile', cv.profile.map((s) => `<p>${text(t(s))}</p>`).join('\n'), ' section--profile');
 
   const tags = (list, todo) =>
-    `<ul class="tags">${list.map((x) => `<li class="tag">${esc(x)}</li>`).join('')}${
+    `<ul class="tags">${list.map((x) => `<li class="tag">${esc(typeof x === 'string' ? x : t(x))}</li>`).join('')}${
       todo ? `<li>${text(t(todo))}</li>` : ''
     }</ul>`;
 

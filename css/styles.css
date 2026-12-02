@@ -275,13 +275,13 @@ mark.todo {
    Tulostus / PDF: yksi palsta, mustavalkoinen, ATS-ystävällinen
    ========================================================= */
 @media print {
-  @page { size: A4; margin: 12mm 14mm; }
+  @page { size: A4; margin: 10mm 13mm; }
 
   :root { --text: #000; --muted: #333; --line: #bbb; }
   html, body { background: #fff !important; color: #000 !important; }
-  body { font: 10pt/1.4 var(--font-body); }
+  body { font: 10pt/1.35 var(--font-body); }
 
-  .topbar, .skip-link, .hero__cta, .status__cursor, .interests__photo,
+  .topbar, .skip-link, .hero__cta, .status, .interests__photo,
   .section__title::after, .entry::before { display: none !important; }
 
   .wrap { max-width: none; padding: 0; }
