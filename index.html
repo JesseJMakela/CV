@@ -1,244 +1,229 @@
 <!doctype html>
 <html lang="fi">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <meta name="description" content="Jesse Mäkelä - CV" />
-  <title>Jesse Mäkelä — CV</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jesse Mäkelä – CV</title>
+  <meta name="description" content="Jesse Mäkelä – ohjelmistokehittäjä ja tietotekniikan opiskelija LUT-yliopistosta. Haen kesätyötä tai harjoittelua 2027.">
+  <meta name="author" content="Jesse Mäkelä">
+  <link rel="canonical" href="https://jessejmakela.github.io/CV/">
+  <link rel="alternate" hreflang="fi" href="https://jessejmakela.github.io/CV/">
+  <link rel="alternate" hreflang="en" href="https://jessejmakela.github.io/CV/english/">
+  <link rel="alternate" hreflang="x-default" href="https://jessejmakela.github.io/CV/">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Jesse Mäkelä – CV">
+  <meta property="og:description" content="Jesse Mäkelä – ohjelmistokehittäjä ja tietotekniikan opiskelija LUT-yliopistosta. Haen kesätyötä tai harjoittelua 2027.">
+  <meta property="og:url" content="https://jessejmakela.github.io/CV/">
+  <meta property="og:image" content="https://jessejmakela.github.io/CV/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="fi_FI">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#1F4FD8">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Inter:wght@400;600&family=JetBrains+Mono:wght@500&display=swap">
   <link rel="stylesheet" href="css/styles.css">
-  <meta name="theme-color" content="#0f1724">
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'Arial', 'sans-serif'],
-          },
-        }
-      }
-    }
-  </script>
 </head>
-<body class="bg-slate-50 dark:bg-slate-900 text-slate-900 dark:text-slate-100 transition-colors">
-  <!-- Header -->
-  <header class="border-b border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 print:hidden">
-    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
-      <div>
-        <h1 class="text-xl font-bold">Jesse Mäkelä - CV</h1>
-      </div>
-      <nav class="flex gap-2">
-        <a href="english/index.html" class="inline-flex items-center justify-center px-3 py-1.5 text-sm border border-slate-300 dark:border-slate-600 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700 transition" title="Switch to English">English</a>
-        <button id="printBtn" class="px-3 py-1.5 text-sm border border-slate-300 dark:border-slate-600 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700 transition" title="Lataa / Tulosta">Lataa PDF</button>
-        <button id="themeToggle" class="px-3 py-1.5 text-lg border border-slate-300 dark:border-slate-600 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700 transition" aria-label="Vaihda teema">🌙</button>
+<body>
+  <a class="skip-link" href="#sisalto">Siirry sisältöön</a>
+
+  <header class="topbar">
+    <div class="wrap topbar__inner">
+      <span class="topbar__logo" aria-hidden="true">JM</span>
+      <nav class="topbar__nav">
+        <a class="btn btn--ghost" href="english/" hreflang="en" lang="en">In English</a>
+        <button class="btn btn--ghost" type="button" id="printBtn">Lataa PDF</button>
       </nav>
     </div>
   </header>
 
-  <!-- Main Content -->
-  <main class="max-w-6xl mx-auto px-6 py-8 grid lg:grid-cols-[320px_1fr] gap-6">
-    <!-- Sidebar -->
-    <aside class="space-y-6">
-      <!-- Profile -->
-      <div class="text-center lg:text-left overflow-hidden rounded-2xl shadow-lg max-w-xs mx-auto lg:mx-0 mb-4">
-        <img src="img/jesse_makela uus.jpg" alt="Jesse Mäkelä" class="max-w-xs w-full" style="margin-top: -60px;">
+  <main id="sisalto">
+    <section class="hero">
+      <div class="wrap hero__inner">
+        <picture class="hero__photo"><source srcset="img/jesse-makela.avif" type="image/avif"><source srcset="img/jesse-makela.webp" type="image/webp"><img src="img/jesse-makela.jpg" alt="Jesse Mäkelä hymyilee mustassa Cluster-collegepaidassa" width="480" height="480" fetchpriority="high"></picture>
+        <div class="hero__text">
+          <p class="status"><span class="status__prompt" aria-hidden="true">&gt;</span> tila: <strong>haen kesätyötä tai harjoittelua 2027</strong><span class="status__cursor" aria-hidden="true"></span></p>
+          <h1 class="hero__name">Jesse Mäkelä</h1>
+          <p class="hero__title">Ohjelmistokehittäjä ja tietotekniikan opiskelija</p>
+          <p class="hero__cta"><a class="btn btn--primary" href="mailto:jesse.j.makela@gmail.com">Ota yhteyttä</a></p>
+          <h2 class="visually-hidden">Yhteystiedot</h2>
+          <ul class="contact">
+            <li><span class="contact__label">Sähköposti</span> <a href="mailto:jesse.j.makela@gmail.com">jesse.j.makela@gmail.com</a></li>
+            <li><span class="contact__label">Puhelin</span> <a href="tel:+358442102215">+358 44 210 2215</a></li>
+            <li><span class="contact__label">Paikkakunta</span> Lappeenranta</li>
+            <li><span class="contact__label">LinkedIn</span> <a href="https://www.linkedin.com/in/jessejmakela" rel="me">linkedin.com/in/jessejmakela</a></li>
+            <li><span class="contact__label">GitHub</span> <a href="https://github.com/JesseJMakela" rel="me">github.com/JesseJMakela</a></li>
+          </ul>
+        </div>
       </div>
-
-      <!-- Contact -->
-      <section class="bg-white dark:bg-slate-800 rounded-xl shadow-md p-5 border border-slate-200 dark:border-slate-700">
-        <h3 class="font-bold text-lg mb-3">Yhteystiedot</h3>
-        <ul class="space-y-2 text-sm">
-          <li class="break-words">
-            <strong>Asuinpaikka:</strong><br>
-            Lappeenranta, Suomi
-          </li>
-          <li class="break-words">
-            <strong>Sähköposti:</strong><br>
-            <a href="mailto:jesse.j.makela@gmail.com" class="text-blue-600 dark:text-blue-400 hover:underline">jesse.j.makela@gmail.com</a>
-          </li>
-          <li>
-            <strong>Puhelin:</strong><br>
-            <a href="tel:+358442102215" class="text-blue-600 dark:text-blue-400 hover:underline">+358 44 2102215</a>
-          </li>
-        </ul>
-      </section>
-
-      <!-- Skills -->
-      <section class="bg-white dark:bg-slate-800 rounded-xl shadow-md p-5 border border-slate-200 dark:border-slate-700">
-        <h3 class="font-bold text-lg mb-3">Taidot</h3>
-        <ul class="space-y-2 text-sm">
-          <li>• Asiakaspalvelu</li>
-          <li>• Ohjelmistokehitys</li>
-          <li>• Tiimityö</li>
-          <li>• Ihmistaidot</li>
-          <li>• Empatia</li>
-          <li>• Johtajuus</li>
-          <li>• AI Native</li>
-        </ul>
-        <div class="mt-4 pt-4 border-t border-slate-200 dark:border-slate-700">
-          <p class="text-xs font-semibold text-slate-600 dark:text-slate-400 mb-2">Tekniset taidot</p>
-          <p class="text-sm">Web-development, databases, software testing, project management, GIT/Versionhallinta</p>
-        </div>
-        <div class="mt-4 pt-4 border-t border-slate-200 dark:border-slate-700">
-          <p class="text-xs font-semibold text-slate-600 dark:text-slate-400 mb-2"> Tutut Ohjelmointikielet</p>
-          <p class="text-sm">HTML, CSS, JavaScript, Python, Java, C, Rust, SQL, React</p>
-        </div>
-        <div class="mt-4 pt-4 border-t border-slate-200 dark:border-slate-700">
-          <p class="text-xs font-semibold text-slate-600 dark:text-slate-400 mb-2">Kielet</p>
-          <p class="text-sm">Suomi - Native<br>Englanti - Excellent</p>
-        </div>
-      </section>
-
-      <!-- Social -->
-      <section class="bg-white dark:bg-slate-800 rounded-xl shadow-md p-5 border border-slate-200 dark:border-slate-700">
-        <h3 class="font-bold text-lg mb-3">Lisää minusta</h3>
-        <ul class="space-y-2 text-sm">
-          <li>
-            <a href="https://linkedin.com/in/jessejmakela" target="_blank" class="text-blue-600 dark:text-blue-400 hover:underline flex items-center gap-2">
-              <span>🔗</span> LinkedIn - jessejmakela
-            </a>
-          </li>
-          <li>
-            <a href="https://github.com/JesseJMakela" target="_blank" class="text-blue-600 dark:text-blue-400 hover:underline flex items-center gap-2">
-              <span>💻</span> GitHub - JesseJMakela
-            </a>
-          </li>
-        </ul>
-      </section>
-    </aside>
-
-    <!-- Main Content -->
-    <section class="space-y-6">
-      <!-- About Me -->
-      <article class="bg-white dark:bg-slate-800 rounded-xl shadow-md p-6 border border-slate-200 dark:border-slate-700">
-        <h2 class="text-2xl font-bold mb-3">Lyhyesti minusta</h2>
-        <div class="flex flex-col md:flex-row gap-4 items-start">
-          <p class="text-slate-700 dark:text-slate-300 leading-relaxed flex-1">
-            Olen kolmannen vuoden tietotekniikan opiskelija LUT-yliopistossa. Olen innokas oppimaan ja löytämään paikkani alallani. Nautin yhdessä tekemisestä, ja siksi vapaa-ajallani olen aktiivijäsen useassa yliopiston killassa ja kerhossa. Harrastan myös boulderointia ja videopelejä sekä laulan opiskelijabändissä Qlicks.
-          </p>
-          <img src="img/lauluMV.webp" alt="Jesse singing" class="w-32 h-32 rounded-xl object-cover shadow-lg print:hidden">
-        </div>
-      </article>
-
-      <!-- Education -->
-      <article class="bg-white dark:bg-slate-800 rounded-xl shadow-md p-6 border border-slate-200 dark:border-slate-700">
-        <h2 class="text-2xl font-bold mb-4">Koulutus</h2>
-        
-        <!-- High School -->
-        <div class="mb-6 pb-6 border-b border-slate-200 dark:border-slate-700">
-          <div class="flex justify-between items-start mb-1">
-            <h3 class="font-semibold text-lg">Ylioppilastutkinto</h3>
-            <span class="text-sm text-slate-600 dark:text-slate-400">2019 - 2022</span>
-          </div>
-          <p class="text-slate-600 dark:text-slate-400">Lappeenrannan lyseon lukio</p>
-        </div>
-        
-        <!-- Leadership Training -->
-        <div class="mb-6 pb-6 border-b border-slate-200 dark:border-slate-700">
-          <h3 class="font-semibold text-lg mb-3">Johtajakoulutus</h3>
-          <div class="flex justify-between items-start mb-1">
-            <p class="text-slate-700 dark:text-slate-300">Varusmiespalvelus</p>
-            <span class="text-sm text-slate-600 dark:text-slate-400">Elo 2022 - Elo 2023</span>
-          </div>
-          <p class="text-slate-600 dark:text-slate-400">Viestikeskus alikersantti, Utin jääkärirykmentti</p>
-        </div>
-        
-        <!-- Academic Education -->
-        <div>
-          <div class="flex justify-between items-start mb-1">
-            <h3 class="font-semibold text-lg">Tekn. Kand. Tietotekniikka</h3>
-            <span class="text-sm text-slate-600 dark:text-slate-400">2023 - nyt</span>
-          </div>
-          <p class="text-slate-600 dark:text-slate-400 mb-2">LUT-yliopisto</p>
-          <p class="text-slate-700 dark:text-slate-300 text-sm">Suoritetut opintopisteet: 143 op</p>
-          <p class="text-slate-700 dark:text-slate-300 text-sm mt-1">
-            Kandidaatintyö: <a href="https://urn.fi/URN:NBN:fi-fe2025081883123" target="_blank" class="text-blue-600 dark:text-blue-400 hover:underline">Pelimoottorin vaihdon vaikutus käyttäjäkokemukseen : case: Counter-Strike</a>
-          </p>
-        </div>
-      </article>
-
-      <!-- Experience -->
-      <article class="bg-white dark:bg-slate-800 rounded-xl shadow-md p-6 border border-slate-200 dark:border-slate-700">
-        <h2 class="text-2xl font-bold mb-4">Työkokemus</h2>
-        
-        <!-- Motonet -->
-        <div>
-          <div class="flex justify-between items-start mb-2">
-            <h3 class="font-semibold text-lg">Tavaratalon myyjä</h3>
-            <span class="text-sm text-slate-600 dark:text-slate-400">Touko 2024 - Elo 2024</span>
-          </div>
-          <p class="text-slate-600 dark:text-slate-400 mb-2">Motonet</p>
-          <p class="text-slate-700 dark:text-slate-300 text-sm leading-relaxed">
-            Työskentelin myyjänä ja asiakaspalvelijana monipuolisissa tehtävissä kassalla, infopisteessä ja myymälässä. Opin uudet järjestelmät nopeasti ja toimin työssäni oma-aloitteisesti. Asiakaspalvelusta saamani palaute oli kiitettävää, ja tulin sujuvasti toimeen erilaisten asiakkaiden sekä työkavereideni kanssa. Ratkaisin ongelmatilanteita näppärästi ja osasin tarvittaessa pyytää apua.
-          </p>
-        </div>
-      </article>
-
-      <!-- Student Organization Activities -->
-      <article class="bg-white dark:bg-slate-800 rounded-xl shadow-md p-6 border border-slate-200 dark:border-slate-700">
-        <h2 class="text-2xl font-bold mb-4">Opiskelijajärjestötoiminta</h2>
-        
-        <!-- Cluster -->
-        <div class="mb-6 pb-6 border-b border-slate-200 dark:border-slate-700">
-          <h3 class="font-semibold text-lg mb-3">Cluster ry</h3>
-          
-          <!-- Previous Role -->
-          <div class="mb-4">
-            <div class="flex justify-between items-start mb-2">
-              <h4 class="font-semibold">EI-sektori</h4>
-              <span class="text-sm text-slate-600 dark:text-slate-400">2024 - 2025</span>
-            </div>
-            <p class="text-slate-700 dark:text-slate-300 text-sm leading-relaxed">
-              Toimin yhtenä tapahtumanjärjestäjänä ja hallituksen jäsenenä Cluster-killassa. 
-            </p>
-          </div>
-
-          <!-- Current Role -->
-          <div>
-            <div class="flex justify-between items-start mb-2">
-              <h4 class="font-semibold">Edunvalvonta- ja kurssipalautteenvastaava</h4>
-              <span class="text-sm text-slate-600 dark:text-slate-400">2025 - 2026</span>
-            </div>
-            <p class="text-slate-700 dark:text-slate-300 text-sm leading-relaxed">
-              Edunvalvonta lappeenrannan tietotekniikan opiskelijoille, sekä kurssipalautteiden kerääminen ja analysointi yhteistyössä opiskelijoiden ja opetushenkilökunnan kanssa.
-            </p>
-          </div>
-        </div>
-
-        <!-- Ruut.ry -->
-        <div class="mb-6 pb-6 border-b border-slate-200 dark:border-slate-700">
-          <h3 class="font-semibold text-lg mb-3">Ruut ry</h3>
-          <div class="flex justify-between items-start mb-2">
-            <h4 class="font-semibold">Varapuheenjohtaja</h4>
-            <span class="text-sm text-slate-600 dark:text-slate-400">2026 - nyt</span>
-          </div>
-          <p class="text-slate-700 dark:text-slate-300 text-sm leading-relaxed">
-            Videopeli- ja erityisesti LAN-tapahtumien järjestäminen.
-          </p>
-        </div>
-
-        <!-- Powi.ry -->
-        <div>
-          <div class="flex justify-between items-start mb-2">
-            <h3 class="font-semibold text-lg">Powi ry</h3>
-            <span class="text-sm text-slate-600 dark:text-slate-400">2025 - nyt</span>
-          </div>
-          <p class="text-slate-700 dark:text-slate-300 text-sm leading-relaxed">
-            Vappulehti Hässi, Kyykkä ja Opiskelijakulttuuri
-          </p>
-        </div>
-      </article>
     </section>
+
+    <div class="wrap layout">
+      <div class="layout__main">
+        <section class="section section--profile" id="profile" aria-labelledby="h-profile">
+          <h2 class="section__title" id="h-profile">Profiili</h2>
+          <p>Olen tekniikan kandidaatti LUT-yliopistosta, ja opiskelen nyt maisteriohjelmassa Responsible Information Systems Development.</p>
+          <p>Kandidaatintyössäni tutkin, miten pelimoottorin vaihto vaikutti Counter-Striken käyttäjäkokemukseen. Maisteriopinnoissa keskityn ohjelmistojen mallintamiseen, käyttäjäkokemuksen suunnitteluun ja vastuulliseen tietojärjestelmäkehitykseen.</p>
+          <p>Olen käyttänyt tekoälytyökaluja opinnoissani niiden alkuajoista asti.</p>
+          <p>Haen kesätyötä tai harjoittelua ohjelmistokehityksen tehtävistä kesäksi 2027. <mark class="todo">TODO: mitkä roolityypit (esim. web-kehitys, testaus, backend, data ja tekoäly)?</mark></p>
+        </section>
+        <section class="section" id="projects" aria-labelledby="h-projects">
+          <h2 class="section__title" id="h-projects">Projektit</h2>
+          <div class="projects">
+            <article class="project">
+              <h3 class="project__name">Kyykka.app</h3>
+              <p>Turnausjärjestelmä kyykkäturnausten järjestäjille ja osallistujille.</p>
+              <dl class="project__meta">
+                <div><dt>Roolini</dt><dd><mark class="todo">TODO: oma roolini projektissa</mark></dd></div>
+                <div><dt>Tulos</dt><dd><mark class="todo">TODO: tulos tai mitä opin</mark></dd></div>
+              </dl>
+              <ul class="tags"><li><mark class="todo">TODO: teknologiat</mark></li></ul>
+              <p class="project__link"><mark class="todo">TODO: linkki (kyykka.app ei vastannut tarkistuksessa)</mark></p>
+            </article>
+            <article class="project">
+              <h3 class="project__name">Kandidaatintyö: Pelimoottorin vaihdon vaikutus käyttäjäkokemukseen, case Counter-Strike</h3>
+              <p>Tutkin, miten Counter-Striken siirtyminen uuteen pelimoottoriin vaikutti pelaajien käyttäjäkokemukseen.</p>
+              <dl class="project__meta">
+                <div><dt>Roolini</dt><dd>Tekijä, LUT-yliopisto 2025</dd></div>
+                <div><dt>Tulos</dt><dd><mark class="todo">TODO: keskeinen tulos</mark></dd></div>
+              </dl>
+              <ul class="tags"><li class="tag">UX</li><li><mark class="todo">TODO: menetelmä</mark></li></ul>
+              <p class="project__link"><a href="https://urn.fi/URN:NBN:fi-fe2025081883123" data-print="urn.fi/URN:NBN:fi-fe2025081883123">Lue työ →</a></p>
+            </article>
+          </div>
+        </section>
+        <section class="section" id="education" aria-labelledby="h-education">
+          <h2 class="section__title" id="h-education">Koulutus</h2>
+          <div class="timeline">
+            <article class="entry">
+              <div class="entry__head">
+                <h3 class="entry__title">Diplomi-insinööri, Responsible Information Systems Development</h3>
+                <p class="entry__period"><mark class="todo">TODO: aloitusvuosi – nyt</mark></p>
+              </div>
+              <p class="entry__org">LUT-yliopisto</p>
+              <ul class="entry__list"><li>Arvioitu valmistuminen viimeistään 2029.</li><li>Olennaiset kurssit: Software Engineering Models and Modeling, Research Design and Methods, Responsible Information System Design and Deployment, User Experience Design.</li></ul>
+            </article>
+            <article class="entry">
+              <div class="entry__head">
+                <h3 class="entry__title">Tekniikan kandidaatti, tietotekniikka</h3>
+                <p class="entry__period">2023 – 2025</p>
+              </div>
+              <p class="entry__org">LUT-yliopisto</p>
+              <ul class="entry__list"><li>180 op, valmistunut.</li><li>Kandidaatintyö valmistui 8/2025 (ks. Projektit).</li></ul>
+            </article>
+            <article class="entry">
+              <div class="entry__head">
+                <h3 class="entry__title">Varusmiespalvelus, johtajakoulutus</h3>
+                <p class="entry__period">8/2022 – 8/2023</p>
+              </div>
+              <p class="entry__org">Utin jääkärirykmentti</p>
+              <ul class="entry__list"><li>Viestikeskusalikersantti.</li></ul>
+            </article>
+            <article class="entry">
+              <div class="entry__head">
+                <h3 class="entry__title">Ylioppilastutkinto</h3>
+                <p class="entry__period">2019 – 2022</p>
+              </div>
+              <p class="entry__org">Lappeenrannan lyseon lukio</p>
+            </article>
+          </div>
+        </section>
+        <section class="section" id="work" aria-labelledby="h-work">
+          <h2 class="section__title" id="h-work">Työkokemus</h2>
+          <div class="timeline">
+            <article class="entry">
+              <div class="entry__head">
+                <h3 class="entry__title">Opetusassistentti, Ohjelmoinnin perusteet</h3>
+                <p class="entry__period">9/2026 – 12/2026</p>
+              </div>
+              <p class="entry__org">LUT-yliopisto</p>
+              <ul class="entry__list"><li><mark class="todo">TODO: 2–4 konkreettista tehtävää tai aikaansaannosta (esim. montako opiskelijaa ohjasin)</mark></li></ul>
+            </article>
+            <article class="entry">
+              <div class="entry__head">
+                <h3 class="entry__title">IT-assistentti</h3>
+                <p class="entry__period">5/2026 – 8/2026</p>
+              </div>
+              <p class="entry__org">Meita</p>
+              <ul class="entry__list"><li><mark class="todo">TODO: 2–4 konkreettista tehtävää tai aikaansaannosta</mark></li></ul>
+            </article>
+            <article class="entry">
+              <div class="entry__head">
+                <h3 class="entry__title">Tavaratalon myyjä</h3>
+                <p class="entry__period">5/2024 – 8/2024</p>
+              </div>
+              <p class="entry__org">Motonet</p>
+              <ul class="entry__list"><li>Palvelin asiakkaita kassalla, infopisteessä ja myymälässä.</li><li>Opin myymälän järjestelmät nopeasti ja toimin oma-aloitteisesti.</li><li>Sain asiakaspalvelustani kiitettävää palautetta.</li><li>Ratkaisin ongelmatilanteita ja pyysin tarvittaessa apua.</li></ul>
+            </article>
+          </div>
+        </section>
+        <section class="section" id="positions" aria-labelledby="h-positions">
+          <h2 class="section__title" id="h-positions">Luottamustehtävät</h2>
+          <div class="timeline">
+            <article class="entry">
+              <div class="entry__head">
+                <h3 class="entry__title">Varapuheenjohtaja</h3>
+                <p class="entry__period">2026 –</p>
+              </div>
+              <p class="entry__org">Ruut ry</p>
+              <ul class="entry__list"><li>Järjestän videopeli- ja erityisesti LAN-tapahtumia.</li><li><mark class="todo">TODO: tapahtumat ja osallistujamäärät</mark></li></ul>
+            </article>
+            <article class="entry">
+              <div class="entry__head">
+                <h3 class="entry__title">Edunvalvonta- ja kurssipalautevastaava</h3>
+                <p class="entry__period">2025 – 2026</p>
+              </div>
+              <p class="entry__org">Cluster ry</p>
+              <ul class="entry__list"><li>Valvoin Lappeenrannan tietotekniikan opiskelijoiden etua.</li><li>Keräsin ja analysoin kurssipalautetta yhdessä opiskelijoiden ja opetushenkilökunnan kanssa.</li><li><mark class="todo">TODO: mitä sain aikaan?</mark></li></ul>
+            </article>
+            <article class="entry">
+              <div class="entry__head">
+                <h3 class="entry__title">Hallituksen jäsen, EI-sektori</h3>
+                <p class="entry__period">2024 – 2025</p>
+              </div>
+              <p class="entry__org">Cluster ry</p>
+              <ul class="entry__list"><li>Järjestin tapahtumia osana killan hallitusta.</li><li><mark class="todo">TODO: mitä tapahtumia ja kuinka monelle?</mark></li></ul>
+            </article>
+            <article class="entry">
+              <div class="entry__head">
+                <h3 class="entry__title"><mark class="todo">TODO: rooli</mark></h3>
+                <p class="entry__period">2025 –</p>
+              </div>
+              <p class="entry__org">Powi ry</p>
+              <ul class="entry__list"><li>Toiminta-alueet: vappulehti Hässi, kyykkä ja opiskelijakulttuuri.</li><li><mark class="todo">TODO: mitä tein?</mark></li></ul>
+            </article>
+          </div>
+        </section>
+      </div>
+      <aside class="layout__side">
+        <section class="section section--side" id="skills" aria-labelledby="h-skills">
+          <h2 class="section__title" id="h-skills">Taidot</h2>
+          <h3 class="side__label">Ohjelmointikielet</h3>
+          <ul class="tags"><li class="tag">HTML</li><li class="tag">CSS</li><li class="tag">JavaScript</li><li><mark class="todo">TODO: lisää kielet, joita käytät oikeasti</mark></li></ul>
+          <h3 class="side__label">Teknologiat ja työkalut</h3>
+          <ul class="tags"><li class="tag">Git</li><li class="tag">GitHub</li><li><mark class="todo">TODO: lisää kirjastot ja työkalut</mark></li></ul>
+          <h3 class="side__label">Menetelmät</h3>
+          <ul class="plain"><li>ohjelmistojen mallintaminen</li><li>käyttäjäkokemuksen suunnittelu</li><li>tutkimusmenetelmät</li></ul>
+        </section>
+        <section class="section section--side" id="languages" aria-labelledby="h-languages">
+          <h2 class="section__title" id="h-languages">Kielitaito</h2>
+          <dl class="langs"><div><dt>Suomi</dt><dd>äidinkieli</dd></div><div><dt>Englanti</dt><dd>erinomainen</dd></div></dl>
+        </section>
+        <section class="section section--side section--interests" id="interests" aria-labelledby="h-interests">
+          <h2 class="section__title" id="h-interests">Vapaa-ajalla</h2>
+          <picture class="interests__photo"><source srcset="img/qlicks-laulu.webp" type="image/webp"><img src="img/qlicks-laulu.jpg" alt="Jesse laulaa mikrofoniin Qlicks-bändin keikalla" width="640" height="640" loading="lazy" decoding="async"></picture>
+          <ul class="plain"><li>Laulan opiskelijabändi Qlicksissä.</li><li>Boulderoin.</li><li>Pelaan videopelejä ja käyn LAN-tapahtumissa, nykyään myös järjestän niitä.</li></ul>
+        </section>
+      </aside>
+    </div>
   </main>
 
-  <!-- Footer -->
-  <footer class="border-t border-slate-200 dark:border-slate-700 mt-12 py-6 print:hidden">
-    <div class="max-w-6xl mx-auto px-6 text-center text-sm text-slate-600 dark:text-slate-400">
-      <p>Viimeksi päivitetty 16.1.2025</p>
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <p>Suosittelijat saatavilla pyydettäessä.</p>
+      <p>Päivitetty <time datetime="2026-12-02">02.12.2026</time></p>
     </div>
   </footer>
 
