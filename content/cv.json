@@ -1,0 +1,218 @@
+{
+  "person": {
+    "name": "Jesse Mäkelä",
+    "title": {
+      "fi": "Ohjelmistokehittäjä ja tietotekniikan opiskelija",
+      "en": "Software developer and software engineering student"
+    },
+    "status": {
+      "fi": "haen kesätyötä tai harjoittelua 2027",
+      "en": "looking for a summer job or internship in 2027"
+    },
+    "location": { "fi": "Lappeenranta", "en": "Lappeenranta, Finland" },
+    "email": "jesse.j.makela@gmail.com",
+    "phone": "+358442102215",
+    "phoneDisplay": "+358 44 210 2215",
+    "linkedin": "https://www.linkedin.com/in/jessejmakela",
+    "github": "https://github.com/JesseJMakela",
+    "photoAlt": {
+      "fi": "Jesse Mäkelä hymyilee mustassa Cluster-collegepaidassa",
+      "en": "Jesse Mäkelä smiling in a black Cluster sweatshirt"
+    }
+  },
+
+  "profile": [
+    {
+      "fi": "Olen tekniikan kandidaatti LUT-yliopistosta, ja opiskelen nyt maisteriohjelmassa Responsible Information Systems Development.",
+      "en": "I hold a B.Sc. (Tech.) from LUT University and I am now studying in the master's programme Responsible Information Systems Development."
+    },
+    {
+      "fi": "Kandidaatintyössäni tutkin, miten pelimoottorin vaihto vaikutti Counter-Striken käyttäjäkokemukseen. Maisteriopinnoissa keskityn ohjelmistojen mallintamiseen, käyttäjäkokemuksen suunnitteluun ja vastuulliseen tietojärjestelmäkehitykseen.",
+      "en": "In my bachelor's thesis I studied how changing the game engine affected the user experience of Counter-Strike. In my master's studies I focus on software modelling, user experience design and responsible information systems development."
+    },
+    {
+      "fi": "Olen käyttänyt tekoälytyökaluja opinnoissani niiden alkuajoista asti.",
+      "en": "I have used AI tools in my studies since their early days."
+    },
+    {
+      "fi": "Haen kesätyötä tai harjoittelua ohjelmistokehityksen tehtävistä kesäksi 2027. TODO: mitkä roolityypit (esim. web-kehitys, testaus, backend, data ja tekoäly)?",
+      "en": "I am looking for a summer job or internship in software development for summer 2027. TODO: which role types (e.g. web development, testing, backend, data and AI)?"
+    }
+  ],
+
+  "projects": [
+    {
+      "name": { "fi": "Kyykka.app", "en": "Kyykka.app" },
+      "description": {
+        "fi": "Turnausjärjestelmä kyykkäturnausten järjestäjille ja osallistujille.",
+        "en": "A tournament system for organisers and players of kyykkä tournaments."
+      },
+      "role": { "fi": "TODO: oma roolini projektissa", "en": "TODO: my role in the project" },
+      "tags": [],
+      "tagsTodo": { "fi": "TODO: teknologiat", "en": "TODO: technologies" },
+      "outcome": { "fi": "TODO: tulos tai mitä opin", "en": "TODO: result or what I learned" },
+      "link": null,
+      "linkTodo": { "fi": "TODO: linkki (kyykka.app ei vastannut tarkistuksessa)", "en": "TODO: link (kyykka.app did not respond when checked)" }
+    },
+    {
+      "name": {
+        "fi": "Kandidaatintyö: Pelimoottorin vaihdon vaikutus käyttäjäkokemukseen, case Counter-Strike",
+        "en": "Bachelor's thesis: The effect of a game engine change on user experience, case Counter-Strike"
+      },
+      "description": {
+        "fi": "Tutkin, miten Counter-Striken siirtyminen uuteen pelimoottoriin vaikutti pelaajien käyttäjäkokemukseen.",
+        "en": "I studied how Counter-Strike's move to a new game engine affected the players' user experience."
+      },
+      "role": { "fi": "Tekijä, LUT-yliopisto 2025", "en": "Author, LUT University 2025" },
+      "tags": ["UX"],
+      "tagsTodo": { "fi": "TODO: menetelmä", "en": "TODO: method" },
+      "outcome": { "fi": "TODO: keskeinen tulos", "en": "TODO: key finding" },
+      "link": { "url": "https://urn.fi/URN:NBN:fi-fe2025081883123", "label": "urn.fi/URN:NBN:fi-fe2025081883123" },
+      "linkLabel": { "fi": "Lue työ", "en": "Read the thesis (in Finnish)" }
+    }
+  ],
+
+  "education": [
+    {
+      "degree": { "fi": "Diplomi-insinööri, Responsible Information Systems Development", "en": "M.Sc. (Tech.), Responsible Information Systems Development" },
+      "org": { "fi": "LUT-yliopisto", "en": "LUT University" },
+      "period": { "fi": "TODO: aloitusvuosi – nyt", "en": "TODO: start year – present" },
+      "details": [
+        { "fi": "Arvioitu valmistuminen viimeistään 2029.", "en": "Expected graduation by 2029." },
+        { "fi": "Olennaiset kurssit: Software Engineering Models and Modeling, Research Design and Methods, Responsible Information System Design and Deployment, User Experience Design.", "en": "Relevant courses: Software Engineering Models and Modeling, Research Design and Methods, Responsible Information System Design and Deployment, User Experience Design." }
+      ]
+    },
+    {
+      "degree": { "fi": "Tekniikan kandidaatti, tietotekniikka", "en": "B.Sc. (Tech.), Software Engineering" },
+      "org": { "fi": "LUT-yliopisto", "en": "LUT University" },
+      "period": { "fi": "2023 – 2025", "en": "2023 – 2025" },
+      "details": [
+        { "fi": "180 op, valmistunut.", "en": "180 ECTS, graduated." },
+        { "fi": "Kandidaatintyö valmistui 8/2025 (ks. Projektit).", "en": "Bachelor's thesis completed in August 2025 (see Projects)." }
+      ]
+    },
+    {
+      "degree": { "fi": "Varusmiespalvelus, johtajakoulutus", "en": "Military service, leadership training" },
+      "org": { "fi": "Utin jääkärirykmentti", "en": "Utti Jaeger Regiment" },
+      "period": { "fi": "8/2022 – 8/2023", "en": "Aug 2022 – Aug 2023" },
+      "details": [
+        { "fi": "Viestikeskusalikersantti.", "en": "Corporal, communications centre." }
+      ]
+    },
+    {
+      "degree": { "fi": "Ylioppilastutkinto", "en": "Matriculation examination" },
+      "org": { "fi": "Lappeenrannan lyseon lukio", "en": "Lappeenranta Lyseo Upper Secondary School" },
+      "period": { "fi": "2019 – 2022", "en": "2019 – 2022" },
+      "details": []
+    }
+  ],
+
+  "work": [
+    {
+      "title": { "fi": "Opetusassistentti, Ohjelmoinnin perusteet", "en": "Teaching Assistant, Programming Fundamentals" },
+      "org": { "fi": "LUT-yliopisto", "en": "LUT University" },
+      "period": { "fi": "9/2026 – 12/2026", "en": "Sep 2026 – Dec 2026" },
+      "bullets": [
+        { "fi": "TODO: 2–4 konkreettista tehtävää tai aikaansaannosta (esim. montako opiskelijaa ohjasin)", "en": "TODO: 2–4 concrete tasks or achievements (e.g. how many students I supported)" }
+      ]
+    },
+    {
+      "title": { "fi": "IT-assistentti", "en": "Information Technology Assistant" },
+      "org": { "fi": "Meita", "en": "Meita" },
+      "period": { "fi": "5/2026 – 8/2026", "en": "May 2026 – Aug 2026" },
+      "bullets": [
+        { "fi": "TODO: 2–4 konkreettista tehtävää tai aikaansaannosta", "en": "TODO: 2–4 concrete tasks or achievements" }
+      ]
+    },
+    {
+      "title": { "fi": "Tavaratalon myyjä", "en": "Department store salesperson" },
+      "org": { "fi": "Motonet", "en": "Motonet" },
+      "period": { "fi": "5/2024 – 8/2024", "en": "May 2024 – Aug 2024" },
+      "bullets": [
+        { "fi": "Palvelin asiakkaita kassalla, infopisteessä ja myymälässä.", "en": "I served customers at the checkout, the information desk and on the shop floor." },
+        { "fi": "Opin myymälän järjestelmät nopeasti ja toimin oma-aloitteisesti.", "en": "I learned the store's systems quickly and worked on my own initiative." },
+        { "fi": "Sain asiakaspalvelustani kiitettävää palautetta.", "en": "I received excellent feedback on my customer service." },
+        { "fi": "Ratkaisin ongelmatilanteita ja pyysin tarvittaessa apua.", "en": "I solved problem situations and asked for help when needed." }
+      ]
+    }
+  ],
+
+  "positions": [
+    {
+      "title": { "fi": "Varapuheenjohtaja", "en": "Vice Chair" },
+      "org": { "fi": "Ruut ry", "en": "Ruut ry" },
+      "period": { "fi": "2026 –", "en": "2026 –" },
+      "bullets": [
+        { "fi": "Järjestän videopeli- ja erityisesti LAN-tapahtumia.", "en": "I organise video game events, especially LAN parties." },
+        { "fi": "TODO: tapahtumat ja osallistujamäärät", "en": "TODO: events and attendance figures" }
+      ]
+    },
+    {
+      "title": { "fi": "Edunvalvonta- ja kurssipalautevastaava", "en": "Advocacy and Course Feedback Officer" },
+      "org": { "fi": "Cluster ry", "en": "Cluster ry" },
+      "period": { "fi": "2025 – 2026", "en": "2025 – 2026" },
+      "bullets": [
+        { "fi": "Valvoin Lappeenrannan tietotekniikan opiskelijoiden etua.", "en": "I represented the interests of software engineering students in Lappeenranta." },
+        { "fi": "Keräsin ja analysoin kurssipalautetta yhdessä opiskelijoiden ja opetushenkilökunnan kanssa.", "en": "I collected and analysed course feedback together with students and teaching staff." },
+        { "fi": "TODO: mitä sain aikaan?", "en": "TODO: what did I achieve?" }
+      ]
+    },
+    {
+      "title": { "fi": "Hallituksen jäsen, EI-sektori", "en": "Board member, EI sector" },
+      "org": { "fi": "Cluster ry", "en": "Cluster ry" },
+      "period": { "fi": "2024 – 2025", "en": "2024 – 2025" },
+      "bullets": [
+        { "fi": "Järjestin tapahtumia osana killan hallitusta.", "en": "I organised events as part of the guild's board." },
+        { "fi": "TODO: mitä tapahtumia ja kuinka monelle?", "en": "TODO: which events and for how many people?" }
+      ]
+    },
+    {
+      "title": { "fi": "TODO: rooli", "en": "TODO: role" },
+      "org": { "fi": "Powi ry", "en": "Powi ry" },
+      "period": { "fi": "2025 –", "en": "2025 –" },
+      "bullets": [
+        { "fi": "Toiminta-alueet: vappulehti Hässi, kyykkä ja opiskelijakulttuuri.", "en": "Areas: the May Day magazine Hässi, kyykkä and student culture." },
+        { "fi": "TODO: mitä tein?", "en": "TODO: what did I do?" }
+      ]
+    }
+  ],
+
+  "skills": [
+    {
+      "label": { "fi": "Ohjelmointikielet", "en": "Programming languages" },
+      "items": ["HTML", "CSS", "JavaScript"],
+      "todo": { "fi": "TODO: lisää kielet, joita käytät oikeasti", "en": "TODO: add the languages you actually use" }
+    },
+    {
+      "label": { "fi": "Teknologiat ja työkalut", "en": "Technologies and tools" },
+      "items": ["Git", "GitHub"],
+      "todo": { "fi": "TODO: lisää kirjastot ja työkalut", "en": "TODO: add frameworks and tools" }
+    },
+    {
+      "label": { "fi": "Menetelmät", "en": "Methods" },
+      "items": [],
+      "itemsText": [
+        { "fi": "ohjelmistojen mallintaminen", "en": "software modelling" },
+        { "fi": "käyttäjäkokemuksen suunnittelu", "en": "user experience design" },
+        { "fi": "tutkimusmenetelmät", "en": "research methods" }
+      ]
+    }
+  ],
+
+  "languages": [
+    { "name": { "fi": "Suomi", "en": "Finnish" }, "level": { "fi": "äidinkieli", "en": "native" } },
+    { "name": { "fi": "Englanti", "en": "English" }, "level": { "fi": "erinomainen", "en": "excellent" } }
+  ],
+
+  "interests": {
+    "items": [
+      { "fi": "Laulan opiskelijabändi Qlicksissä.", "en": "I sing in the student band Qlicks." },
+      { "fi": "Boulderoin.", "en": "I go bouldering." },
+      { "fi": "Pelaan videopelejä ja käyn LAN-tapahtumissa, nykyään myös järjestän niitä.", "en": "I play video games and go to LAN parties, and these days I also organise them." }
+    ],
+    "photoAlt": {
+      "fi": "Jesse laulaa mikrofoniin Qlicks-bändin keikalla",
+      "en": "Jesse singing into a microphone at a Qlicks gig"
+    }
+  }
+}

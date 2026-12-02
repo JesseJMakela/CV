@@ -1,0 +1,29 @@
+{
+  "pageTitle": { "fi": "Jesse Mäkelä – CV", "en": "Jesse Mäkelä – CV (EN)" },
+  "description": {
+    "fi": "Jesse Mäkelä – ohjelmistokehittäjä ja tietotekniikan opiskelija LUT-yliopistosta. Haen kesätyötä tai harjoittelua 2027.",
+    "en": "Jesse Mäkelä – software developer and software engineering student at LUT University. Looking for a summer job or internship in 2027."
+  },
+  "skipLink": { "fi": "Siirry sisältöön", "en": "Skip to content" },
+  "langSwitch": { "fi": "In English", "en": "Suomeksi" },
+  "printButton": { "fi": "Lataa PDF", "en": "Download PDF" },
+  "contactButton": { "fi": "Ota yhteyttä", "en": "Get in touch" },
+  "contactHeading": { "fi": "Yhteystiedot", "en": "Contact" },
+  "emailLabel": { "fi": "Sähköposti", "en": "Email" },
+  "phoneLabel": { "fi": "Puhelin", "en": "Phone" },
+  "locationLabel": { "fi": "Paikkakunta", "en": "Location" },
+  "sections": {
+    "profile": { "fi": "Profiili", "en": "Profile" },
+    "projects": { "fi": "Projektit", "en": "Projects" },
+    "education": { "fi": "Koulutus", "en": "Education" },
+    "work": { "fi": "Työkokemus", "en": "Work experience" },
+    "positions": { "fi": "Luottamustehtävät", "en": "Positions of trust" },
+    "skills": { "fi": "Taidot", "en": "Skills" },
+    "languages": { "fi": "Kielitaito", "en": "Languages" },
+    "interests": { "fi": "Vapaa-ajalla", "en": "Outside studies" }
+  },
+  "roleLabel": { "fi": "Roolini", "en": "My role" },
+  "outcomeLabel": { "fi": "Tulos", "en": "Outcome" },
+  "references": { "fi": "Suosittelijat saatavilla pyydettäessä.", "en": "References available on request." },
+  "updated": { "fi": "Päivitetty", "en": "Updated" }
+}
