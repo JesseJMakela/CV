@@ -50,8 +50,7 @@
       "role": { "fi": "Suunnittelin ja toteutin koko järjestelmän yksin.", "en": "I designed and built the whole system on my own." },
       "tags": ["Python", "TypeScript", "Docker", "Azure (Bicep)"],
       "outcome": { "fi": "Kehitys on käynnissä.", "en": "Development is in progress." },
-      "link": { "url": "https://github.com/Polytekninen-Willimiesklubi/kyykka-app", "label": "github.com/Polytekninen-Willimiesklubi/kyykka-app" },
-      "linkLabel": { "fi": "Katso koodi GitHubissa", "en": "View the code on GitHub" }
+      "link": null
     },
     {
       "name": {
@@ -77,7 +76,7 @@
     {
       "degree": { "fi": "Diplomi-insinööri, Responsible Information Systems Development", "en": "M.Sc. (Tech.), Responsible Information Systems Development" },
       "org": { "fi": "LUT-yliopisto", "en": "LUT University" },
-      "period": { "fi": "TODO: aloitusvuosi – nyt", "en": "TODO: start year – present" },
+      "period": { "fi": "2026 – nyt", "en": "2026 – present" },
       "details": [
         { "fi": "Arvioitu valmistuminen viimeistään 2029.", "en": "Expected graduation by 2029." },
         { "fi": "Olennaiset kurssit: Software Engineering Models and Modeling, Research Design and Methods, Responsible Information System Design and Deployment, User Experience Design.", "en": "Relevant courses: Software Engineering Models and Modeling, Research Design and Methods, Responsible Information System Design and Deployment, User Experience Design." }
@@ -113,7 +112,8 @@
       "org": { "fi": "LUT-yliopisto", "en": "LUT University" },
       "period": { "fi": "9/2026 – 12/2026", "en": "Sep 2026 – Dec 2026" },
       "bullets": [
-        { "fi": "TODO: 2–4 konkreettista tehtävää tai aikaansaannosta (esim. montako opiskelijaa ohjasin)", "en": "TODO: 2–4 concrete tasks or achievements (e.g. how many students I supported)" }
+        { "fi": "Pidin harjoituksia ja tarkistin harjoitustöitä.", "en": "I ran exercise sessions and graded exercise assignments." },
+        { "fi": "Opastin opiskelijoita kurssin asioissa.", "en": "I guided students with questions about the course." }
       ]
     },
     {
@@ -121,7 +121,8 @@
       "org": { "fi": "Meita", "en": "Meita" },
       "period": { "fi": "5/2026 – 8/2026", "en": "May 2026 – Aug 2026" },
       "bullets": [
-        { "fi": "TODO: 2–4 konkreettista tehtävää tai aikaansaannosta", "en": "TODO: 2–4 concrete tasks or achievements" }
+        { "fi": "Hoidin lähitukitehtäviä.", "en": "I handled on-site IT support tasks." },
+        { "fi": "Huolehdin logistiikkakeskuksen ylläpidosta.", "en": "I took care of maintaining the logistics centre." }
       ]
     },
     {
@@ -143,8 +144,8 @@
       "org": { "fi": "Ruut ry", "en": "Ruut ry" },
       "period": { "fi": "2026 –", "en": "2026 –" },
       "bullets": [
-        { "fi": "Järjestän videopeli- ja erityisesti LAN-tapahtumia.", "en": "I organise video game events, especially LAN parties." },
-        { "fi": "TODO: tapahtumat ja osallistujamäärät", "en": "TODO: events and attendance figures" }
+        { "fi": "Vastasin Haalarilan.it-tapahtuman pääjärjestelyistä. Osallistujia oli lähes 200.", "en": "I was in charge of the main arrangements for the Haalarilan.it LAN party, with almost 200 participants." },
+        { "fi": "Järjestin LagFest-LAN-tapahtuman.", "en": "I organised the LagFest LAN party." }
       ]
     },
     {
@@ -153,8 +154,7 @@
       "period": { "fi": "2025 – 2026", "en": "2025 – 2026" },
       "bullets": [
         { "fi": "Valvoin Lappeenrannan tietotekniikan opiskelijoiden etua.", "en": "I represented the interests of software engineering students in Lappeenranta." },
-        { "fi": "Keräsin ja analysoin kurssipalautetta yhdessä opiskelijoiden ja opetushenkilökunnan kanssa.", "en": "I collected and analysed course feedback together with students and teaching staff." },
-        { "fi": "TODO: mitä sain aikaan?", "en": "TODO: what did I achieve?" }
+        { "fi": "Keräsin ja analysoin kurssipalautetta yhdessä opiskelijoiden ja opetushenkilökunnan kanssa.", "en": "I collected and analysed course feedback together with students and teaching staff." }
       ]
     },
     {
@@ -162,17 +162,15 @@
       "org": { "fi": "Cluster ry", "en": "Cluster ry" },
       "period": { "fi": "2024 – 2025", "en": "2024 – 2025" },
       "bullets": [
-        { "fi": "Järjestin tapahtumia osana killan hallitusta.", "en": "I organised events as part of the guild's board." },
-        { "fi": "TODO: mitä tapahtumia ja kuinka monelle?", "en": "TODO: which events and for how many people?" }
+        { "fi": "Järjestin hallituksessa matalan kynnyksen tapahtumia opiskelijoille, kuten sitsejä ja kiltahuoneen kahvitilaisuuksia.", "en": "As a board member I organised low-threshold events for students, such as sitsit dinner parties and guild room coffee events." }
       ]
     },
     {
-      "title": { "fi": "TODO: rooli", "en": "TODO: role" },
+      "title": { "fi": "NKL-vastaava (Nationaali Kyykkä League)", "en": "NKL Coordinator (Nationaali Kyykkä League)" },
       "org": { "fi": "Powi ry", "en": "Powi ry" },
       "period": { "fi": "2025 –", "en": "2025 –" },
       "bullets": [
-        { "fi": "Toiminta-alueet: vappulehti Hässi, kyykkä ja opiskelijakulttuuri.", "en": "Areas: the May Day magazine Hässi, kyykkä and student culture." },
-        { "fi": "TODO: mitä tein?", "en": "TODO: what did I do?" }
+        { "fi": "Toiminta-alueet: vappulehti Hässi, kyykkä ja opiskelijakulttuuri.", "en": "Areas: the May Day magazine Hässi, kyykkä and student culture." }
       ]
     }
   ],
