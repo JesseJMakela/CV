@@ -1,212 +1,366 @@
-/* Improve image quality */
-img {
-  image-rendering: -webkit-optimize-contrast;
-  image-rendering: crisp-edges;
-  -ms-interpolation-mode: bicubic;
+/* =========================================================
+   Jesse Mäkelä – CV
+   Suunta "LAN": sähkönsininen pääväri, lime-aksentti,
+   monospace-statusrivit ja näppäinmäiset tagit.
+   Ei build-vaihetta: muokkaa suoraan.
+   ========================================================= */
+
+:root {
+  /* Pääväri */
+  --blue-50: #E3EAFC;
+  --blue-500: #1F4FD8;
+  --blue-700: #163CA8;
+  --blue-900: #0F2A7A;
+  /* Aksentti: vain koristeissa ja tummaa tekstiä vasten */
+  --lime: #9BE22D;
+  --lime-50: #EEF9DC;
+  /* Neutraali harmaaskaala (7) */
+  --gray-50: #F7F8FA;
+  --gray-100: #EEF0F3;
+  --gray-200: #D9DDE3;
+  --gray-400: #A9B0BA;
+  --gray-600: #5D6573;
+  --gray-800: #2E333C;
+  --gray-900: #14161A;
+
+  --bg: var(--gray-50);
+  --surface: #fff;
+  --text: var(--gray-900);
+  --muted: var(--gray-600);
+  --line: var(--gray-200);
+  --link: var(--blue-500);
+
+  /* Typografia */
+  --font-display: 'Chakra Petch', 'Segoe UI', system-ui, sans-serif;
+  --font-body: 'Inter', -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, Consolas, monospace;
+
+  /* Välistys */
+  --s-1: .25rem;
+  --s-2: .5rem;
+  --s-3: .75rem;
+  --s-4: 1rem;
+  --s-5: 1.5rem;
+  --s-6: 2rem;
+  --s-7: 3rem;
+  --s-8: 4rem;
+
+  --radius: 10px;
+  --wrap: 72rem;
 }
 
-/* Better font rendering for print */
+/* ---------- Perusta ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 400 1rem/1.6 var(--font-body);
+}
+img { max-width: 100%; height: auto; display: block; }
+h1, h2, h3 { margin: 0; line-height: 1.2; }
+p { margin: 0 0 var(--s-3); }
+ul, dl { margin: 0; padding: 0; }
+a { color: var(--link); text-underline-offset: .18em; }
+a:hover { color: var(--blue-900); }
+:focus-visible { outline: 3px solid var(--blue-500); outline-offset: 3px; border-radius: 4px; }
+
+.wrap { width: 100%; max-width: var(--wrap); margin: 0 auto; padding-inline: var(--s-4); }
+
+.visually-hidden {
+  position: absolute !important; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap;
+}
+.skip-link {
+  position: absolute; left: var(--s-4); top: -3rem; z-index: 10;
+  background: var(--gray-900); color: #fff; padding: var(--s-2) var(--s-3); border-radius: 6px;
+}
+.skip-link:focus { top: var(--s-2); }
+
+mark.todo {
+  background: #FFF1B8; color: #5A4300; padding: 0 .25em; border-radius: 3px;
+  font-family: var(--font-mono); font-size: .85em;
+}
+
+/* ---------- Napit ---------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 44px; padding: 0 var(--s-4);
+  font: 600 .9375rem/1 var(--font-body);
+  border-radius: 8px; border: 2px solid transparent;
+  text-decoration: none; cursor: pointer;
+  transition: background-color .15s, border-color .15s, transform .15s;
+}
+.btn--primary {
+  background: var(--blue-500); color: #fff;
+  box-shadow: 0 4px 0 var(--blue-900);
+}
+.btn--primary:hover { background: var(--blue-700); color: #fff; }
+.btn--primary:active { transform: translateY(2px); box-shadow: 0 2px 0 var(--blue-900); }
+.btn--ghost { background: transparent; color: var(--gray-800); border-color: var(--gray-200); }
+.btn--ghost:hover { border-color: var(--blue-500); color: var(--blue-700); }
+
+/* ---------- Yläpalkki ---------- */
+.topbar { background: var(--surface); border-bottom: 1px solid var(--line); }
+.topbar__inner { display: flex; align-items: center; justify-content: space-between; gap: var(--s-3); min-height: 60px; }
+.topbar__logo {
+  font: 700 1.125rem/1 var(--font-mono); color: var(--blue-500);
+  border-bottom: 3px solid var(--lime); padding-bottom: 2px;
+}
+.topbar__nav { display: flex; gap: var(--s-2); }
+
+/* ---------- Hero ---------- */
+.hero {
+  background-color: var(--surface);
+  /* hillitty ruudukko, kuin LAN-salin lattia */
+  background-image:
+    linear-gradient(var(--gray-100) 1px, transparent 1px),
+    linear-gradient(90deg, var(--gray-100) 1px, transparent 1px);
+  background-size: 32px 32px;
+  border-bottom: 1px solid var(--line);
+}
+.hero__inner > * { min-width: 0; }
+.hero__inner { display: grid; gap: var(--s-5); padding-top: var(--s-6); padding-bottom: var(--s-6); }
+.hero__photo img {
+  width: 140px; height: 140px; border-radius: var(--radius);
+  border: 3px solid var(--surface); box-shadow: 6px 6px 0 var(--blue-500);
+  background: var(--gray-100);
+}
+.status {
+  display: inline-block;
+  margin-bottom: var(--s-4); padding: var(--s-1) var(--s-3);
+  font: 500 .8125rem/1.5 var(--font-mono); color: var(--gray-800);
+  background: var(--lime-50); border: 1px solid #CBEA94; border-radius: 6px;
+}
+.status strong { font-weight: 500; color: var(--gray-900); }
+.status__prompt { color: var(--blue-500); font-weight: 700; }
+.status__cursor {
+  display: inline-block; vertical-align: -.2em; margin-left: .3em;
+  width: .55em; height: 1.1em; background: var(--blue-500);
+  animation: blink 1.1s steps(1) infinite;
+}
+@keyframes blink { 50% { opacity: 0; } }
+
+.hero__name {
+  font: 700 clamp(2.5rem, 9vw, 4.5rem)/1 var(--font-display);
+  letter-spacing: -.01em; color: var(--gray-900);
+}
+.hero__title {
+  margin: var(--s-2) 0 var(--s-5);
+  font: 600 clamp(1.0625rem, 3.5vw, 1.375rem)/1.35 var(--font-display);
+  color: var(--blue-700);
+}
+.hero__cta { margin-bottom: var(--s-5); }
+
+.contact { list-style: none; display: grid; gap: var(--s-2); font-size: .9375rem; }
+.contact li { display: flex; flex-wrap: wrap; gap: 0 var(--s-2); align-items: baseline; }
+.contact__label {
+  min-width: 6.5rem; font: 500 .75rem/1.6 var(--font-mono);
+  text-transform: uppercase; letter-spacing: .04em; color: var(--muted);
+}
+.contact a { word-break: break-word; }
+
+/* ---------- Asettelu ---------- */
+.layout { display: grid; gap: var(--s-6); padding-top: var(--s-6); padding-bottom: var(--s-7); }
+.layout__main, .layout__side { display: grid; gap: var(--s-6); align-content: start; }
+
+.section__title {
+  display: inline-block; margin-bottom: var(--s-4);
+  font: 700 1.5rem/1.2 var(--font-display); color: var(--gray-900);
+}
+.section__title::after {
+  content: ""; display: block; width: 2.5rem; height: 4px; margin-top: var(--s-2);
+  background: var(--lime); border-radius: 2px;
+}
+.section--profile p { font-size: 1.0625rem; max-width: 65ch; }
+
+/* ---------- Projektit ---------- */
+.projects { display: grid; gap: var(--s-4); }
+.project {
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+  border-top: 4px solid var(--blue-500); padding: var(--s-5);
+}
+.project__name { font: 700 1.125rem/1.3 var(--font-display); margin-bottom: var(--s-2); }
+.project__meta { display: grid; gap: var(--s-2); margin: var(--s-3) 0 var(--s-4); font-size: .9375rem; }
+.project__meta dt {
+  font: 500 .75rem/1.6 var(--font-mono); text-transform: uppercase; letter-spacing: .04em; color: var(--muted);
+}
+.project__meta dd { margin: 0; }
+.project__link { margin: var(--s-4) 0 0; font-weight: 600; }
+
+/* Näppäinmäiset tagit */
+.tags { list-style: none; display: flex; flex-wrap: wrap; gap: var(--s-2); align-items: center; }
+.tag {
+  font: 500 .8125rem/1 var(--font-mono); color: var(--gray-800);
+  padding: .45em .65em; background: var(--surface);
+  border: 1px solid var(--gray-400); border-bottom-width: 3px; border-radius: 6px;
+}
+
+/* ---------- Aikajana (koulutus, työ, luottamustehtävät) ---------- */
+.timeline { display: grid; gap: var(--s-5); border-left: 2px solid var(--line); padding-left: var(--s-5); }
+.entry { position: relative; }
+.entry::before {
+  content: ""; position: absolute; left: calc(-1 * var(--s-5) - 7px); top: .4em;
+  width: 12px; height: 12px; border-radius: 3px;
+  background: var(--surface); border: 2px solid var(--blue-500);
+}
+.entry:first-child::before { background: var(--blue-500); }
+.entry__head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 var(--s-4); align-items: baseline; }
+.entry__title { font: 700 1.0625rem/1.35 var(--font-display); }
+.entry__period { margin: 0; font: 500 .8125rem/1.6 var(--font-mono); color: var(--muted); white-space: nowrap; }
+.entry__org { margin: var(--s-1) 0 var(--s-2); color: var(--blue-700); font-weight: 600; }
+.entry__list { padding-left: 1.1rem; display: grid; gap: var(--s-1); }
+.entry__list li::marker { color: var(--blue-500); }
+
+/* ---------- Sivupalsta ---------- */
+.section--side {
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: var(--s-5);
+}
+.section--side .section__title { font-size: 1.25rem; }
+.side__label {
+  margin: var(--s-4) 0 var(--s-2);
+  font: 500 .75rem/1.6 var(--font-mono); text-transform: uppercase; letter-spacing: .04em; color: var(--muted);
+}
+.side__label:first-of-type { margin-top: 0; }
+.plain { list-style: none; display: grid; gap: var(--s-1); }
+.plain li::before { content: "▸ "; color: var(--blue-500); }
+.langs { display: grid; gap: var(--s-2); }
+.langs div { display: flex; justify-content: space-between; gap: var(--s-3); border-bottom: 1px dashed var(--line); padding-bottom: var(--s-1); }
+.langs dt { font-weight: 600; }
+.langs dd { margin: 0; color: var(--muted); }
+.interests__photo img {
+  width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 8px; margin-bottom: var(--s-4);
+}
+
+/* ---------- Alaosa ---------- */
+.footer { border-top: 1px solid var(--line); background: var(--surface); }
+.footer__inner {
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--s-2);
+  padding-top: var(--s-5); padding-bottom: var(--s-5);
+  font-size: .875rem; color: var(--muted);
+}
+.footer p { margin: 0; }
+
+/* ---------- Leveämmät näytöt ---------- */
+@media (min-width: 640px) {
+  .wrap { padding-inline: var(--s-5); }
+  .hero__inner { grid-template-columns: auto 1fr; align-items: center; gap: var(--s-6); }
+  .hero__photo img { width: 180px; height: 180px; }
+  .contact { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--s-5); }
+  .contact li { flex-direction: column; gap: 0; }
+  .contact__label { min-width: 0; }
+}
+@media (min-width: 768px) {
+  .projects { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .layout__side { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .section--interests { grid-column: 1 / -1; display: grid; grid-template-columns: 200px 1fr; column-gap: var(--s-5); align-items: start; }
+  .section--interests .section__title { grid-column: 1 / -1; justify-self: start; }
+  .section--interests .interests__photo img { margin-bottom: 0; }
+}
+@media (min-width: 1024px) {
+  .hero__photo img { width: 220px; height: 220px; }
+  .contact { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .layout { grid-template-columns: minmax(0, 1fr) 20rem; gap: var(--s-7); padding-top: var(--s-7); }
+  .layout__side { grid-template-columns: 1fr; gap: var(--s-5); }
+  .section--interests { display: block; }
+  .section--interests .interests__photo img { margin-bottom: var(--s-4); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+/* =========================================================
+   Tulostus / PDF: yksi palsta, mustavalkoinen, ATS-ystävällinen
+   ========================================================= */
 @media print {
-  body, * {
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif !important;
-    text-rendering: optimizeLegibility !important;
-    -webkit-font-smoothing: antialiased !important;
-    -moz-osx-font-smoothing: grayscale !important;
-  }
-}
+  @page { size: A4; margin: 12mm 14mm; }
 
-/* Print styles - optimized for A4 */
-@media print {
-  @page {
-    size: A4;
-    margin: 10mm;
-  }
-  
-  * {
-    background: white !important;
-    color: black !important;
-  }
-  
-  body {
-    background: white !important;
-    font-size: 9pt !important;
-    line-height: 1.3 !important;
-  }
-  
-  .print\:hidden {
-    display: none !important;
-  }
-  
-  /* Remove shadows and borders for print */
-  * {
-    box-shadow: none !important;
-    border-color: #e5e7eb !important;
-  }
-  
-  /* Ensure good contrast for print */
-  a {
-    color: #000 !important;
-    text-decoration: none !important;
-  }
-  
-  /* Compact layout for A4 */
-  main {
-    display: grid !important;
-    grid-template-columns: 200px 1fr !important;
-    gap: 12px !important;
-    max-width: 100% !important;
-    padding: 0 !important;
-    margin: 0 !important;
-  }
-  
-  /* Reduce all spacing */
-  aside, section {
-    padding: 0 !important;
-  }
-  
-  aside > * {
-    margin-bottom: 8px !important;
-  }
-  
-  section > * {
-    margin-bottom: 8px !important;
-  }
-  
-  /* Compact headings */
-  h1 {
-    font-size: 18pt !important;
-    margin: 0 0 2px 0 !important;
-  }
-  
-  h2 {
-    font-size: 12pt !important;
-    margin: 0 0 4px 0 !important;
-    font-weight: bold !important;
-  }
-  
-  h3 {
-    font-size: 10pt !important;
-    margin: 0 0 2px 0 !important;
-    font-weight: 600 !important;
-  }
-  
-  h4 {
-    font-size: 9pt !important;
-    margin: 0 !important;
-  }
-  
-  p {
-    margin: 0 0 4px 0 !important;
-  }
-  
-  /* Compact lists */
-  ul, ol {
-    margin: 0 !important;
-    padding-left: 12px !important;
-  }
-  
-  li {
-    margin-bottom: 2px !important;
-    line-height: 1.3 !important;
-  }
-  
-  /* Compact cards/sections */
-  article, section {
-    padding: 4px !important;
-    margin-bottom: 6px !important;
-    border: none !important;
-  }
-  
-  /* Hide avatar for space */
-  svg {
-    display: none !important;
-  }
-  
-  /* Compact profile */
-  .text-2xl {
-    font-size: 14pt !important;
-  }
-  
-  .text-xl {
-    font-size: 12pt !important;
-  }
-  
-  .text-lg {
-    font-size: 10pt !important;
-  }
-  
-  .text-sm, .text-base {
-    font-size: 9pt !important;
-  }
-  
-  .text-xs {
-    font-size: 8pt !important;
-  }
-  
-  /* Remove excessive padding */
-  .p-5, .p-6 {
-    padding: 4px !important;
-  }
-  
-  .px-6, .py-8, .py-6 {
-    padding: 0 !important;
-  }
-  
-  .mb-3, .mb-4 {
-    margin-bottom: 3px !important;
-  }
-  
-  .mb-6 {
-    margin-bottom: 4px !important;
-  }
-  
-  .pb-6 {
-    padding-bottom: 4px !important;
-  }
-  
-  .space-y-6 > * + * {
-    margin-top: 6px !important;
-  }
-  
-  .space-y-2 > * + * {
-    margin-top: 2px !important;
-  }
-  
-  .gap-6 {
-    gap: 8px !important;
-  }
-  
-  /* Ensure single page */
-  aside {
-    page-break-inside: avoid;
-    break-inside: avoid;
-  }
-  
-  article {
-    page-break-inside: auto;
-    break-inside: auto;
-  }
-  
-  .border-b {
-    border-bottom: 1px solid #ddd !important;
-  }
-}
+  :root { --text: #000; --muted: #333; --line: #bbb; }
+  html, body { background: #fff !important; color: #000 !important; }
+  body { font: 10pt/1.4 var(--font-body); }
 
-/* Theme toggle - smooth transitions */
-html.dark {
-  color-scheme: dark;
-}
+  .topbar, .skip-link, .hero__cta, .status__cursor, .interests__photo,
+  .section__title::after, .entry::before { display: none !important; }
 
-/* Ensure smooth theme transitions */
-* {
-  transition-property: background-color, border-color, color;
-  transition-duration: 150ms;
-  transition-timing-function: ease-in-out;
-}
+  .wrap { max-width: none; padding: 0; }
+  a { color: #000; text-decoration: none; }
+  a[data-print]::after { content: " (" attr(data-print) ")"; font-weight: 400; }
 
-/* Focus styles for accessibility */
-a:focus,
-button:focus {
-  outline: 3px solid rgba(96, 165, 250, 0.5);
-  outline-offset: 2px;
+  /* Hero: nimi, otsikko, yhteystiedot, pieni kuva */
+  .hero { background: none; border: 0; }
+  .hero__inner { display: block; padding: 0 0 4mm; border-bottom: 1px solid #000; }
+  .hero__photo { float: right; margin-left: 5mm; }
+  .hero__photo img { width: 26mm; height: 26mm; border: 0; box-shadow: none; border-radius: 0; }
+  .status { display: block; background: none; border: 0; padding: 0; margin: 0 0 1mm; font-size: 9pt; color: #000; }
+  .status__prompt { color: #000; }
+  .hero__name { font-size: 22pt; color: #000; }
+  .hero__title { margin: 1mm 0 3mm; font-size: 12pt; color: #000; }
+  .contact { display: block; font-size: 10pt; }
+  .contact li { display: inline; }
+  .contact li:not(:last-child)::after { content: "  ·  "; white-space: pre; }
+  .contact__label { display: none; }
+
+  /* Yksi palsta */
+  .layout, .layout__main, .layout__side { display: block; padding: 0; }
+  .section { margin-top: 4mm; }
+  .section--profile p { font-size: 10pt; max-width: none; margin-bottom: 1mm; }
+  .section--side, .project {
+    background: none; border: 0; border-radius: 0; padding: 0;
+  }
+  .section__title {
+    display: block; margin: 0 0 2mm; padding-bottom: 1mm;
+    font-size: 13pt; color: #000; border-bottom: 1px solid #000;
+  }
+  .section--side .section__title { font-size: 13pt; }
+  .section--interests { display: block; }
+
+  .projects { display: block; }
+  .project { margin-bottom: 2mm; break-inside: avoid; }
+  .project__name { font-size: 11pt; margin-bottom: 1mm; }
+  .project p { margin-bottom: 1mm; }
+  .project__meta { display: block; margin: 0 0 1mm; font-size: 10pt; }
+  .project__meta div { display: block; }
+  .project__meta dt, .project__meta dd { display: inline; }
+  .project__meta dt { font-size: 8.5pt; color: #333; }
+  .project__meta dt::after { content: ": "; }
+  .project__link { margin: 0; font-weight: 400; }
+
+  /* Tagit tavallisena tekstinä */
+  .tags { display: block; }
+  .tags li { display: inline; }
+  .tag { border: 0; padding: 0; font: inherit; color: #000; }
+  .tag:has(+ .tag)::after { content: ", "; }
+  .tag + li:not(.tag)::before { content: " · "; }
+
+  .timeline { display: block; border: 0; padding: 0; }
+  .entry { margin-bottom: 2mm; break-inside: avoid; }
+  .entry__title { font-size: 11pt; }
+  .entry__period { font-size: 9.5pt; color: #333; }
+  .entry__org { margin: 0 0 1mm; color: #000; }
+  .entry__list li::marker { color: #000; }
+  .entry__list { gap: 0; }
+
+  /* Taidot, kielet ja harrastukset riveinä tilan säästämiseksi */
+  .side__label { display: inline; margin: 0; font: 600 10pt/1.4 var(--font-body); text-transform: none; letter-spacing: 0; color: #000; }
+  .side__label::after { content: ": "; }
+  .side__label:not(:first-of-type)::before { content: "\A"; white-space: pre; }
+  .section--side .tags, .section--side .plain { display: inline; }
+  .plain li { display: inline; }
+  .plain li::before { content: none; }
+  .plain li:not(:last-child)::after { content: ", "; }
+  .section--interests .plain li:not(:last-child)::after { content: " "; }
+  .langs { display: block; }
+  .langs div { display: inline; border: 0; padding: 0; }
+  .langs div:not(:last-child)::after { content: "  ·  "; white-space: pre; }
+  .langs dt, .langs dd { display: inline; color: #000; }
+  .langs dt::after { content: " "; }
+
+  mark.todo { background: none; color: #000; border: 1px dashed #000; }
+
+  .footer { border: 0; background: none; margin-top: 5mm; }
+  .footer__inner { padding: 0; color: #000; font-size: 9pt; }
+
+  h2, h3 { break-after: avoid; }
 }
