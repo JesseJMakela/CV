@@ -1,7 +1,7 @@
 {
   "person": {
     "name": "Jesse Mäkelä",
-    "title": { "fi": "Ohjelmistokehittäjä ja tietotekniikan opiskelija", "en": "Software developer and software engineering student" },
+    "title": { "fi": "Tietotekniikan opiskelija", "en": "Software engineering student" },
     "status": { "fi": "haen kesätyötä tai harjoittelua 2027", "en": "looking for a summer job or internship in 2027" },
     "location": { "fi": "Lappeenranta", "en": "Lappeenranta, Finland" },
     "email": "jesse.j.makela@gmail.com",
@@ -12,7 +12,7 @@
     "photoAlt": { "fi": "Jesse Mäkelä hymyilee mustassa Cluster-collegepaidassa", "en": "Jesse Mäkelä smiling in a black Cluster sweatshirt" }
   },
   "profile": [
-    { "fi": "Olen tekniikan kandidaatti LUT-yliopistosta ja opiskelen nyt maisteriohjelmassa Responsible Information Systems Development. Vahvin ohjelmointikieleni on Python, jonka perusteita olen opettanut opetusassistenttina. Minua kiinnostavat erityisesti tekoäly ja data, käyttäjäkokemus sekä ohjelmistojen laatu.", "en": "I hold a B.Sc. (Tech.) from LUT University and I am now studying in the master's programme Responsible Information Systems Development. My strongest language is Python, whose basics I have taught as a teaching assistant. I am especially interested in AI and data, user experience and software quality." },
+    { "fi": "Olen tekniikan kandidaatti LUT-yliopistosta ja opiskelen nyt maisteriohjelmassa Responsible Information Systems Development. Minua kiinnostavat erityisesti tekoäly ja data, käyttäjäkokemus sekä ohjelmistojen laatu.", "en": "I hold a B.Sc. (Tech.) from LUT University and I am now studying in the master's programme Responsible Information Systems Development. I am especially interested in AI and data, user experience and software quality." },
     { "fi": "Olen käyttänyt tekoälytyökaluja opinnoissani niiden yleistymisestä asti ja arvioin niiden tuottamaa tulosta kriittisesti. Esimerkiksi tämän CV-sivuston rakensin yhdessä tekoälyavustajan kanssa.", "en": "I have used AI tools in my studies since they became widely available, and I evaluate their output critically. For example, I built this CV website together with an AI coding assistant." },
     { "fi": "Haen kesäksi 2027 kesätyötä tai harjoittelua data- ja tekoälytehtävistä, käyttäjäkokemuksen suunnittelusta (UX) tai ohjelmistotestauksesta.", "en": "For summer 2027 I am looking for a summer job or internship in data and AI, user experience (UX) design or software testing." }
   ],
@@ -198,7 +198,7 @@
         "C",
         "Rust"
       ],
-      "note": { "fi": "Python vahvin, muut kurssitasolla", "en": "Python strongest, others at course level" }
+      "note": { "fi": "kurssitason osaaminen", "en": "course-level knowledge" }
     },
     {
       "label": { "fi": "Teknologiat ja työkalut", "en": "Technologies and tools" },
