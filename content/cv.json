@@ -199,8 +199,7 @@
       "itemsText": [
         { "fi": "ohjelmistojen mallintaminen", "en": "software modelling" },
         { "fi": "käyttäjäkokemuksen suunnittelu", "en": "user experience design" },
-        { "fi": "tekoäly-ympäristöt", "en": "AI environments" },
-        { "fi": "data", "en": "data" }
+        { "fi": "tekoäly ja data", "en": "AI and data" }
       ]
     }
   ],
