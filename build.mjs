@@ -192,7 +192,7 @@ ${o.roles
     cv.skills
       .map((g) => {
         const body = g.items.length
-          ? tags(g.items, g.todo)
+          ? tags(g.items, g.todo) + (g.note ? `\n<p class="side__note">${text(t(g.note))}</p>` : '')
           : `<ul class="plain">${(g.itemsText || []).map((x) => `<li>${text(t(x))}</li>`).join('')}</ul>`;
         return `<h3 class="side__label">${esc(t(g.label))}</h3>\n${body}`;
       })

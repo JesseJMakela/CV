@@ -232,6 +232,7 @@ mark.todo {
   font: 500 .75rem/1.6 var(--font-mono); text-transform: uppercase; letter-spacing: .04em; color: var(--muted);
 }
 .side__label:first-of-type { margin-top: 0; }
+.side__note { margin: var(--s-2) 0 0; font-size: .875rem; color: var(--muted); }
 .plain { list-style: none; display: grid; gap: var(--s-1); }
 .plain li::before { content: "▸ "; color: var(--blue-500); }
 .langs { display: grid; gap: var(--s-2); }
@@ -391,6 +392,10 @@ mark.todo {
   .section--side .tags, .section--side .plain { display: inline; }
   .section--side .tag { display: inline; padding: 0; border: 0; background: none; font: 400 10pt/1.4 var(--font-body); color: var(--gray-900); }
   .section--side .tag:has(+ .tag)::after { content: ", "; }
+  .side__note { display: inline; margin: 0; font-size: 10pt; }
+  .side__note::before { content: " ("; }
+  .side__note::after { content: ")\A"; white-space: pre; }
+  .side__label + .tags:has(+ .side__note)::after { content: none; }
   .side__label + .tags::after, .side__label + .plain::after { content: "\A"; white-space: pre; }
   .plain li { display: inline; }
   .plain li::before { content: none; }
