@@ -155,7 +155,36 @@ ${list
 
   const education = section('education', entries(cv.education, 'education'));
   const work = section('work', entries(cv.work, 'work'));
-  const positions = section('positions', entries(cv.positions, 'positions'));
+  const bulletList = (items, indentBy) =>
+    items && items.length
+      ? `\n${' '.repeat(indentBy)}<ul class="entry__list">${items.map((b) => `<li>${text(t(b))}</li>`).join('')}</ul>`
+      : '';
+  const organizations = section(
+    'organizations',
+    `<div class="orgs">
+${cv.organizations
+  .map(
+    (o) => `  <article class="org">
+    <div class="entry__head">
+      <h3 class="org__name">${esc(t(o.name))}</h3>${o.period ? `\n      <p class="entry__period">${text(t(o.period))}</p>` : ''}
+    </div>${bulletList(o.bullets, 4)}
+    <div class="timeline">
+${o.roles
+  .map(
+    (r) => `      <div class="entry">
+        <div class="entry__head">
+          <h4 class="entry__title">${text(t(r.title))}</h4>
+          <p class="entry__period">${text(t(r.period))}</p>
+        </div>${bulletList(r.bullets, 8)}
+      </div>`
+  )
+  .join('\n')}
+    </div>
+  </article>`
+  )
+  .join('\n')}
+</div>`
+  );
 
   const skills = section(
     'skills',
@@ -219,7 +248,7 @@ ${list
     projects,
     education,
     work,
-    positions,
+    organizations,
     skills,
     languages,
     interests,

@@ -1,77 +1,52 @@
 {
   "person": {
     "name": "Jesse Mäkelä",
-    "title": {
-      "fi": "Ohjelmistokehittäjä ja tietotekniikan opiskelija",
-      "en": "Software developer and software engineering student"
-    },
-    "status": {
-      "fi": "haen kesätyötä tai harjoittelua 2027",
-      "en": "looking for a summer job or internship in 2027"
-    },
+    "title": { "fi": "Ohjelmistokehittäjä ja tietotekniikan opiskelija", "en": "Software developer and software engineering student" },
+    "status": { "fi": "haen kesätyötä tai harjoittelua 2027", "en": "looking for a summer job or internship in 2027" },
     "location": { "fi": "Lappeenranta", "en": "Lappeenranta, Finland" },
     "email": "jesse.j.makela@gmail.com",
     "phone": "+358442102215",
     "phoneDisplay": "+358 44 210 2215",
     "linkedin": "https://www.linkedin.com/in/jessejmakela",
     "github": "https://github.com/JesseJMakela",
-    "photoAlt": {
-      "fi": "Jesse Mäkelä hymyilee mustassa Cluster-collegepaidassa",
-      "en": "Jesse Mäkelä smiling in a black Cluster sweatshirt"
-    }
+    "photoAlt": { "fi": "Jesse Mäkelä hymyilee mustassa Cluster-collegepaidassa", "en": "Jesse Mäkelä smiling in a black Cluster sweatshirt" }
   },
-
   "profile": [
-    {
-      "fi": "Olen tekniikan kandidaatti LUT-yliopistosta, ja opiskelen nyt maisteriohjelmassa Responsible Information Systems Development.",
-      "en": "I hold a B.Sc. (Tech.) from LUT University and I am now studying in the master's programme Responsible Information Systems Development."
-    },
-    {
-      "fi": "Kandidaatintyössäni tutkin, miten pelimoottorin vaihto vaikutti Counter-Striken käyttäjäkokemukseen. Maisteriopinnoissa keskityn ohjelmistojen mallintamiseen, käyttäjäkokemuksen suunnitteluun ja vastuulliseen tietojärjestelmäkehitykseen.",
-      "en": "In my bachelor's thesis I studied how changing the game engine affected the user experience of Counter-Strike. In my master's studies I focus on software modelling, user experience design and responsible information systems development."
-    },
-    {
-      "fi": "Olen käyttänyt tekoälytyökaluja opintojeni tukena siitä lähtien, kun ne tulivat laajasti saataville. Siksi kutsun itseäni AI-natiiviksi. Tiedän kuitenkin, että tekoäly on vain työkalu: sen hyödyt riippuvat käyttäjän osaamisesta ja kyvystä arvioida tuloksia kriittisesti.",
-      "en": "I have used AI tools to support my studies ever since they became widely available, which is why I call myself AI-native. I also know that AI is only as effective as the person using it, so I always evaluate its output critically."
-    },
-    {
-      "fi": "Haen kesätyötä tai harjoittelua kesäksi 2027 web- ja backend-kehityksen, testauksen, datan ja tekoälyn tai käyttäjäkokemuksen suunnittelun (UX) tehtävistä.",
-      "en": "I am looking for a summer job or internship for summer 2027 in web or backend development, testing, data and AI, or user experience (UX) design."
-    }
+    { "fi": "Olen tekniikan kandidaatti LUT-yliopistosta, ja opiskelen nyt maisteriohjelmassa Responsible Information Systems Development.", "en": "I hold a B.Sc. (Tech.) from LUT University and I am now studying in the master's programme Responsible Information Systems Development." },
+    { "fi": "Kandidaatintyössäni tutkin, miten pelimoottorin vaihto vaikutti Counter-Striken käyttäjäkokemukseen. Maisteriopinnoissa keskityn ohjelmistojen mallintamiseen, käyttäjäkokemuksen suunnitteluun ja vastuulliseen tietojärjestelmäkehitykseen.", "en": "In my bachelor's thesis I studied how changing the game engine affected the user experience of Counter-Strike. In my master's studies I focus on software modelling, user experience design and responsible information systems development." },
+    { "fi": "Olen käyttänyt tekoälytyökaluja opintojeni tukena siitä lähtien, kun ne tulivat laajasti saataville. Siksi kutsun itseäni AI-natiiviksi. Tiedän kuitenkin, että tekoäly on vain työkalu: sen hyödyt riippuvat käyttäjän osaamisesta ja kyvystä arvioida tuloksia kriittisesti.", "en": "I have used AI tools to support my studies ever since they became widely available, which is why I call myself AI-native. I also know that AI is only as effective as the person using it, so I always evaluate its output critically." },
+    { "fi": "Haen kesätyötä tai harjoittelua kesäksi 2027 web- ja backend-kehityksen, testauksen, datan ja tekoälyn tai käyttäjäkokemuksen suunnittelun (UX) tehtävistä.", "en": "I am looking for a summer job or internship for summer 2027 in web or backend development, testing, data and AI, or user experience (UX) design." }
   ],
-
   "projects": [
     {
       "name": { "fi": "Kyykka.app", "en": "Kyykka.app" },
-      "description": {
-        "fi": "Turnausjärjestelmä kyykkäturnausten järjestäjille ja osallistujille.",
-        "en": "A tournament system for organisers and players of kyykkä tournaments."
-      },
+      "description": { "fi": "Turnausjärjestelmä kyykkäturnausten järjestäjille ja osallistujille.", "en": "A tournament system for organisers and players of kyykkä tournaments." },
       "role": { "fi": "Suunnittelin ja toteutin koko järjestelmän yksin.", "en": "I designed and built the whole system on my own." },
-      "tags": ["Python", "TypeScript", "Docker", "Azure (Bicep)"],
+      "tags": [
+        "Python",
+        "TypeScript",
+        "Docker",
+        "Azure (Bicep)"
+      ],
       "outcome": { "fi": "Kehitys on käynnissä.", "en": "Development is in progress." },
       "link": null
     },
     {
-      "name": {
-        "fi": "Kandidaatintyö: Pelimoottorin vaihdon vaikutus käyttäjäkokemukseen, case Counter-Strike",
-        "en": "Bachelor's thesis: The effect of a game engine change on user experience, case Counter-Strike"
-      },
-      "description": {
-        "fi": "Tutkin, miten Counter-Striken siirtyminen uuteen pelimoottoriin vaikutti pelaajien käyttäjäkokemukseen.",
-        "en": "I studied how Counter-Strike's move to a new game engine affected the players' user experience."
-      },
+      "name": { "fi": "Kandidaatintyö: Pelimoottorin vaihdon vaikutus käyttäjäkokemukseen, case Counter-Strike", "en": "Bachelor's thesis: The effect of a game engine change on user experience, case Counter-Strike" },
+      "description": { "fi": "Tutkin, miten Counter-Striken siirtyminen uuteen pelimoottoriin vaikutti pelaajien käyttäjäkokemukseen.", "en": "I studied how Counter-Strike's move to a new game engine affected the players' user experience." },
       "role": { "fi": "Tekijä, LUT-yliopisto 2025", "en": "Author, LUT University 2025" },
-      "tags": ["UX", { "fi": "kyselytutkimus", "en": "survey research" }],
-      "outcome": {
-        "fi": "Pelimoottorin vaihto Source 2:een muutti pelin tuntumaa merkittävästi, mutta tekninen kehitys ei automaattisesti parantanut käyttäjäkokemusta, koska pelaajien odotukset ja tottumukset vaikuttavat kokemukseen vahvasti.",
-        "en": "Moving to the Source 2 engine changed the feel of the game significantly, but technical progress did not automatically improve the user experience, because players' expectations and habits strongly shape how they experience the game."
+      "tags": [
+        "UX",
+        { "fi": "kyselytutkimus", "en": "survey research" }
+      ],
+      "outcome": { "fi": "Pelimoottorin vaihto Source 2:een muutti pelin tuntumaa merkittävästi, mutta tekninen kehitys ei automaattisesti parantanut käyttäjäkokemusta, koska pelaajien odotukset ja tottumukset vaikuttavat kokemukseen vahvasti.", "en": "Moving to the Source 2 engine changed the feel of the game significantly, but technical progress did not automatically improve the user experience, because players' expectations and habits strongly shape how they experience the game." },
+      "link": {
+        "url": "https://urn.fi/URN:NBN:fi-fe2025081883123",
+        "label": "urn.fi/URN:NBN:fi-fe2025081883123"
       },
-      "link": { "url": "https://urn.fi/URN:NBN:fi-fe2025081883123", "label": "urn.fi/URN:NBN:fi-fe2025081883123" },
       "linkLabel": { "fi": "Lue työ", "en": "Read the thesis (in Finnish)" }
     }
   ],
-
   "education": [
     {
       "degree": { "fi": "Diplomi-insinööri, Responsible Information Systems Development", "en": "M.Sc. (Tech.), Responsible Information Systems Development" },
@@ -105,7 +80,6 @@
       "details": []
     }
   ],
-
   "work": [
     {
       "title": { "fi": "Opetusassistentti, Ohjelmoinnin perusteet", "en": "Teaching Assistant, Programming Fundamentals" },
@@ -137,52 +111,82 @@
       ]
     }
   ],
-
-  "positions": [
+  "organizations": [
     {
-      "title": { "fi": "Varapuheenjohtaja", "en": "Vice Chair" },
-      "org": { "fi": "Ruut ry", "en": "Ruut ry" },
-      "period": { "fi": "2026 –", "en": "2026 –" },
-      "bullets": [
-        { "fi": "Vastasin Haalarilan.it-tapahtuman pääjärjestelyistä. Osallistujia oli lähes 200.", "en": "I was in charge of the main arrangements for the Haalarilan.it LAN party, with almost 200 participants." },
-        { "fi": "Järjestin LagFest-LAN-tapahtuman.", "en": "I organised the LagFest LAN party." }
+      "name": { "fi": "Cluster ry", "en": "Cluster ry" },
+      "roles": [
+        {
+          "title": { "fi": "Edunvalvonta- ja kurssipalautevastaava", "en": "Advocacy and Course Feedback Officer" },
+          "period": { "fi": "2025 – 2026", "en": "2025 – 2026" },
+          "bullets": [
+            { "fi": "Valvoin Lappeenrannan tietotekniikan opiskelijoiden etua.", "en": "I represented the interests of software engineering students in Lappeenranta." },
+            { "fi": "Keräsin ja analysoin kurssipalautetta yhdessä opiskelijoiden ja opetushenkilökunnan kanssa.", "en": "I collected and analysed course feedback together with students and teaching staff." }
+          ]
+        },
+        {
+          "title": { "fi": "Hallituksen jäsen, EI-sektori", "en": "Board member, EI sector" },
+          "period": { "fi": "2024 – 2025", "en": "2024 – 2025" },
+          "bullets": [
+            { "fi": "Järjestin hallituksessa matalan kynnyksen tapahtumia opiskelijoille, kuten sitsejä ja kiltahuoneen kahvitilaisuuksia.", "en": "As a board member I organised low-threshold events for students, such as sitsit dinner parties and guild room coffee events." }
+          ]
+        }
       ]
     },
     {
-      "title": { "fi": "Edunvalvonta- ja kurssipalautevastaava", "en": "Advocacy and Course Feedback Officer" },
-      "org": { "fi": "Cluster ry", "en": "Cluster ry" },
-      "period": { "fi": "2025 – 2026", "en": "2025 – 2026" },
-      "bullets": [
-        { "fi": "Valvoin Lappeenrannan tietotekniikan opiskelijoiden etua.", "en": "I represented the interests of software engineering students in Lappeenranta." },
-        { "fi": "Keräsin ja analysoin kurssipalautetta yhdessä opiskelijoiden ja opetushenkilökunnan kanssa.", "en": "I collected and analysed course feedback together with students and teaching staff." }
+      "name": { "fi": "Ruut ry", "en": "Ruut ry" },
+      "roles": [
+        {
+          "title": { "fi": "Varapuheenjohtaja", "en": "Vice Chair" },
+          "period": { "fi": "2026 –", "en": "2026 –" },
+          "bullets": [
+            { "fi": "Vastasin Haalarilan.it-tapahtuman pääjärjestelyistä. Osallistujia oli lähes 200.", "en": "I was in charge of the main arrangements for the Haalarilan.it LAN party, with almost 200 participants." },
+            { "fi": "Järjestin LagFest-LAN-tapahtuman.", "en": "I organised the LagFest LAN party." }
+          ]
+        }
       ]
     },
     {
-      "title": { "fi": "Hallituksen jäsen, EI-sektori", "en": "Board member, EI sector" },
-      "org": { "fi": "Cluster ry", "en": "Cluster ry" },
-      "period": { "fi": "2024 – 2025", "en": "2024 – 2025" },
-      "bullets": [
-        { "fi": "Järjestin hallituksessa matalan kynnyksen tapahtumia opiskelijoille, kuten sitsejä ja kiltahuoneen kahvitilaisuuksia.", "en": "As a board member I organised low-threshold events for students, such as sitsit dinner parties and guild room coffee events." }
-      ]
-    },
-    {
-      "title": { "fi": "NKL-vastaava (Nationaali Kyykkä League)", "en": "NKL Coordinator (Nationaali Kyykkä League)" },
-      "org": { "fi": "Powi ry", "en": "Powi ry" },
+      "name": { "fi": "Powi ry", "en": "Powi ry" },
       "period": { "fi": "2025 –", "en": "2025 –" },
       "bullets": [
         { "fi": "Toiminta-alueet: vappulehti Hässi, kyykkä ja opiskelijakulttuuri.", "en": "Areas: the May Day magazine Hässi, kyykkä and student culture." }
+      ],
+      "roles": [
+        {
+          "title": { "fi": "NKL-vastaava (Nationaali Kyykkä League)", "en": "NKL Coordinator (Nationaali Kyykkä League)" },
+          "period": { "fi": "2027", "en": "2027" },
+          "bullets": []
+        }
       ]
     }
   ],
-
   "skills": [
     {
       "label": { "fi": "Ohjelmointikielet", "en": "Programming languages" },
-      "items": ["Python", "TypeScript", "Java", "JavaScript", "SQL", "HTML", "CSS", "C", "Rust"]
+      "items": [
+        "Python",
+        "TypeScript",
+        "Java",
+        "JavaScript",
+        "SQL",
+        "HTML",
+        "CSS",
+        "C",
+        "Rust"
+      ]
     },
     {
       "label": { "fi": "Teknologiat ja työkalut", "en": "Technologies and tools" },
-      "items": ["React", "Node.js", "Docker", "Azure (Bicep)", "Git", "GitHub", "VS Code", { "fi": "tekoälyavustajat", "en": "AI coding assistants" }]
+      "items": [
+        "React",
+        "Node.js",
+        "Docker",
+        "Azure (Bicep)",
+        "Git",
+        "GitHub",
+        "VS Code",
+        { "fi": "tekoälyavustajat", "en": "AI coding assistants" }
+      ]
     },
     {
       "label": { "fi": "Menetelmät", "en": "Methods" },
@@ -194,21 +198,22 @@
       ]
     }
   ],
-
   "languages": [
-    { "name": { "fi": "Suomi", "en": "Finnish" }, "level": { "fi": "äidinkieli", "en": "native" } },
-    { "name": { "fi": "Englanti", "en": "English" }, "level": { "fi": "erinomainen", "en": "excellent" } }
+    {
+      "name": { "fi": "Suomi", "en": "Finnish" },
+      "level": { "fi": "äidinkieli", "en": "native" }
+    },
+    {
+      "name": { "fi": "Englanti", "en": "English" },
+      "level": { "fi": "erinomainen", "en": "excellent" }
+    }
   ],
-
   "interests": {
     "items": [
       { "fi": "Laulan opiskelijabändi Qlicksissä.", "en": "I sing in the student band Qlicks." },
       { "fi": "Boulderoin.", "en": "I go bouldering." },
       { "fi": "Pelaan videopelejä ja käyn LAN-tapahtumissa, nykyään myös järjestän niitä.", "en": "I play video games and go to LAN parties, and these days I also organise them." }
     ],
-    "photoAlt": {
-      "fi": "Jesse laulaa mikrofoniin Qlicks-bändin keikalla",
-      "en": "Jesse singing into a microphone at a Qlicks gig"
-    }
+    "photoAlt": { "fi": "Jesse laulaa mikrofoniin Qlicks-bändin keikalla", "en": "Jesse singing into a microphone at a Qlicks gig" }
   }
 }

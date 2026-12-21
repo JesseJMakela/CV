@@ -17,7 +17,7 @@
     "projects": { "fi": "Projektit", "en": "Projects" },
     "education": { "fi": "Koulutus", "en": "Education" },
     "work": { "fi": "Työkokemus", "en": "Work experience" },
-    "positions": { "fi": "Luottamustehtävät", "en": "Positions of trust" },
+    "organizations": { "fi": "Opiskelijajärjestötoiminta", "en": "Student organisations" },
     "skills": { "fi": "Taidot", "en": "Skills" },
     "languages": { "fi": "Kielitaito", "en": "Languages" },
     "interests": { "fi": "Vapaa-ajalla", "en": "Outside studies" }
