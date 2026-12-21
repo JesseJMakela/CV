@@ -279,101 +279,133 @@ mark.todo {
 }
 
 /* =========================================================
-   Tulostus / PDF: yksi palsta, mustavalkoinen, ATS-ystävällinen
+   Tulostus / PDF: sama LAN-ilme kuin sivulla, yksi palsta.
+   Teksti pysyy oikeana tekstinä, joten ATS-järjestelmät lukevat sen.
+   build.mjs tekee tästä valmiit PDF-tiedostot.
    ========================================================= */
 @media print {
-  @page { size: A4; margin: 10mm 13mm; }
+  @page { size: A4; margin: 11mm 13mm 12mm; }
 
-  :root { --text: #000; --muted: #333; --line: #bbb; }
-  html, body { background: #fff !important; color: #000 !important; }
-  body { font: 10pt/1.35 var(--font-body); }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  html, body { background: #fff !important; }
+  body { font: 10pt/1.35 var(--font-body); color: var(--gray-900); }
 
-  .topbar, .skip-link, .hero__cta, .status, .interests__photo,
-  .section__title::after, .entry::before { display: none !important; }
+  .topbar, .skip-link, .hero__cta, .status__cursor, .interests__photo { display: none !important; }
 
   .wrap { max-width: none; padding: 0; }
-  a { color: #000; text-decoration: none; }
-  a[data-print]::after { content: " (" attr(data-print) ")"; font-weight: 400; }
+  a { color: inherit; text-decoration: none; }
+  a[data-print]::after { content: " (" attr(data-print) ")"; color: var(--gray-600); font-weight: 400; }
 
-  /* Hero: nimi, otsikko, yhteystiedot, pieni kuva */
+  /* ---------- Otsikkokortti ---------- */
   .hero { background: none; border: 0; }
-  .hero__inner { display: block; padding: 0 0 4mm; border-bottom: 1px solid #000; }
-  .hero__photo { float: right; margin-left: 5mm; }
-  .hero__photo img { width: 26mm; height: 26mm; border: 0; box-shadow: none; border-radius: 0; }
-  .status { display: block; background: none; border: 0; padding: 0; margin: 0 0 1mm; font-size: 9pt; color: #000; }
-  .status__prompt { color: #000; }
-  .hero__name { font-size: 22pt; color: #000; }
-  .hero__title { margin: 1mm 0 3mm; font-size: 12pt; color: #000; }
-  .contact { display: block; font-size: 10pt; }
+  .hero__inner {
+    display: flex; align-items: center; gap: 6mm;
+    padding: 4.5mm 6mm; border-radius: 3mm;
+    background-color: var(--blue-500);
+    background-image:
+      linear-gradient(rgba(255,255,255,.07) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,.07) 1px, transparent 1px);
+    background-size: 6mm 6mm;
+    color: #fff;
+  }
+  .hero__photo { order: 2; margin-left: auto; flex: none; }
+  .hero__photo img {
+    width: 27mm; height: 27mm; border-radius: 2mm;
+    border: .7mm solid #fff; box-shadow: 1.5mm 1.5mm 0 var(--lime);
+  }
+  .hero__text { order: 1; min-width: 0; }
+  .status {
+    display: inline-block; margin: 0 0 2mm; padding: .6mm 2mm;
+    font-size: 8pt; color: var(--gray-900);
+    background: var(--lime); border: 0; border-radius: 1mm;
+  }
+  .status strong { color: var(--gray-900); }
+  .status__prompt { color: var(--blue-900); }
+  .hero__name { font-size: 25pt; color: #fff; }
+  .hero__title { margin: 1mm 0 3mm; font-size: 12pt; color: #fff; }
+  .contact { display: block; font-size: 9pt; color: #fff; }
   .contact li { display: inline; }
-  .contact li:not(:last-child)::after { content: "  ·  "; white-space: pre; }
+  .contact li:not(:last-child)::after { content: "   ·   "; white-space: pre; color: var(--lime); }
   .contact__label { display: none; }
+  .contact a { color: #fff; }
 
-  /* Yksi palsta */
+  /* ---------- Osiot ---------- */
   .layout, .layout__main, .layout__side { display: block; padding: 0; }
   .section { margin-top: 4mm; }
+  .section--side { background: none; border: 0; border-radius: 0; padding: 0; }
+  .section__title, .section--side .section__title {
+    display: flex; align-items: center; gap: 2.5mm;
+    margin: 0 0 2mm; font-size: 13pt; color: var(--blue-900);
+  }
+  .section__title::before {
+    content: ""; flex: none; width: 2.6mm; height: 2.6mm; border-radius: .6mm; background: var(--lime);
+  }
+  .section__title::after {
+    content: ""; display: block; flex: 1; width: auto; height: .3mm; margin: 0;
+    background: var(--gray-200); border-radius: 0;
+  }
   .section--profile p { font-size: 10pt; max-width: none; margin-bottom: 1mm; }
-  .section--side, .project {
-    background: none; border: 0; border-radius: 0; padding: 0;
-  }
-  .section__title {
-    display: block; margin: 0 0 2mm; padding-bottom: 1mm;
-    font-size: 13pt; color: #000; border-bottom: 1px solid #000;
-  }
-  .section--side .section__title { font-size: 13pt; }
-  .section--interests { display: block; }
 
+  /* ---------- Projektit ---------- */
   .projects { display: block; }
-  .project { margin-bottom: 2mm; break-inside: avoid; }
-  .project__name { font-size: 11pt; margin-bottom: 1mm; }
-  .project p { margin-bottom: 1mm; }
-  .project__meta { display: block; margin: 0 0 1mm; font-size: 10pt; }
+  .project {
+    margin-bottom: 2mm; padding: 2mm 4mm; break-inside: avoid;
+    background: var(--gray-50); border: 0; border-left: .9mm solid var(--blue-500); border-radius: 0 2mm 2mm 0;
+  }
+  .project__name { font-size: 10.5pt; margin-bottom: .8mm; color: var(--gray-900); }
+  .project p { margin-bottom: .8mm; }
+  .project__meta { display: block; margin: 0 0 1.5mm; font-size: 10pt; }
   .project__meta div { display: block; }
   .project__meta dt, .project__meta dd { display: inline; }
-  .project__meta dt { font-size: 8.5pt; color: #333; }
-  .project__meta dt::after { content: ": "; }
-  .project__link { margin: 0; font-weight: 400; }
+  .project__meta dt { font-size: 7.5pt; color: var(--gray-600); }
+  .project__meta dt::after { content: "  "; white-space: pre; }
+  .project__link { margin: 1.2mm 0 0; font-weight: 600; color: var(--blue-700); }
+  .project__link a { color: var(--blue-700); }
+  .tags { gap: 1.5mm; }
+  .tag { font-size: 7.5pt; padding: .7mm 1.6mm; border-width: .25mm .25mm .6mm; border-radius: 1mm; background: #fff; }
 
-  /* Tagit tavallisena tekstinä */
-  .tags { display: block; }
-  .tags li { display: inline; }
-  .tag { border: 0; padding: 0; font: inherit; color: #000; }
-  .tag:has(+ .tag)::after { content: ", "; }
-  .tag + li:not(.tag)::before { content: " · "; }
-
-  .timeline { display: block; border: 0; padding: 0; }
-  .entry { margin-bottom: 2mm; break-inside: avoid; }
-  .entry__title { font-size: 11pt; }
-  .orgs { display: block; }
-  .org { margin-bottom: 3mm; }
-  .org__name { font-size: 11.5pt; }
-  .org .timeline { margin-top: 1mm; }
-  .org .entry__title { font-size: 10.5pt; }
-  .org .entry__list, .org > .entry__list { margin-top: .5mm; }
-  .entry__period { font-size: 9.5pt; color: #333; }
-  .entry__org { margin: 0 0 1mm; color: #000; }
-  .entry__list li::marker { color: #000; }
+  /* ---------- Aikajana ---------- */
+  .timeline { gap: 2mm; margin-left: 1.6mm; border-left: .4mm solid var(--gray-200); padding-left: 4mm; }
+  .entry { break-inside: avoid; }
+  .entry::before { left: calc(-4mm - 1.5mm); top: .45em; width: 2.6mm; height: 2.6mm; border-width: .45mm; border-radius: .5mm; }
+  .entry__title { font-size: 10.5pt; }
+  .entry__period { font-size: 8.5pt; }
+  .entry__org { margin: .3mm 0 .8mm; font-size: 10pt; }
   .entry__list { gap: 0; }
 
-  /* Taidot, kielet ja harrastukset riveinä tilan säästämiseksi */
-  .side__label { display: inline; margin: 0; font: 600 10pt/1.4 var(--font-body); text-transform: none; letter-spacing: 0; color: #000; }
-  .side__label::after { content: ": "; }
-  .side__label:not(:first-of-type)::before { content: "\A"; white-space: pre; }
+  .orgs { display: block; }
+  .org { margin-bottom: 3mm; break-inside: avoid; }
+  .org__name { font-size: 11.5pt; }
+  .org > .entry__list { margin-top: .5mm; }
+  .org .timeline { margin-top: 1.5mm; gap: 1.8mm; }
+  .org .entry__list { margin-top: .5mm; }
+
+  /* ---------- Taidot, kielet, vapaa-aika riveinä ---------- */
+  .side__label {
+    display: inline-block; min-width: 42mm; margin: 0;
+    font-size: 7.5pt; color: var(--blue-700);
+  }
+  .side__label:not(:first-of-type) { margin-top: 1mm; }
   .section--side .tags, .section--side .plain { display: inline; }
+  .section--side .tag { display: inline; padding: 0; border: 0; background: none; font: 400 10pt/1.4 var(--font-body); color: var(--gray-900); }
+  .section--side .tag:has(+ .tag)::after { content: ", "; }
+  .side__label + .tags::after, .side__label + .plain::after { content: "\A"; white-space: pre; }
   .plain li { display: inline; }
   .plain li::before { content: none; }
   .plain li:not(:last-child)::after { content: ", "; }
   .section--interests .plain li:not(:last-child)::after { content: " "; }
   .langs { display: block; }
   .langs div { display: inline; border: 0; padding: 0; }
-  .langs div:not(:last-child)::after { content: "  ·  "; white-space: pre; }
-  .langs dt, .langs dd { display: inline; color: #000; }
+  .langs div:not(:last-child)::after { content: "   ·   "; white-space: pre; color: var(--blue-500); }
+  .langs dt, .langs dd { display: inline; }
+  .langs dd { color: var(--gray-600); }
   .langs dt::after { content: " "; }
 
-  mark.todo { background: none; color: #000; border: 1px dashed #000; }
+  mark.todo { background: #FFF1B8; }
 
-  .footer { border: 0; background: none; margin-top: 5mm; }
-  .footer__inner { padding: 0; color: #000; font-size: 9pt; }
+  /* ---------- Alaosa ---------- */
+  .footer { border: 0; background: none; margin-top: 4mm; }
+  .footer__inner { padding: 2mm 0 0; border-top: .3mm solid var(--gray-200); color: var(--gray-600); font-size: 8.5pt; }
 
   h2, h3, h4 { break-after: avoid; }
 }

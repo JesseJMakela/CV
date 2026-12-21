@@ -2,9 +2,10 @@
 // content/cv.json, content/ui.json ja templates/page.html.
 // Pelkkä Node, ei npm-paketteja. Aja: node build.mjs
 
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
 import { dirname, join } from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const root = dirname(fileURLToPath(import.meta.url));
 const read = (p) => readFileSync(join(root, p), 'utf8');
@@ -15,8 +16,8 @@ const template = read('templates/page.html');
 
 const SITE = 'https://jessejmakela.github.io/CV/';
 const LANGS = {
-  fi: { out: 'index.html', base: '', url: SITE, ogLocale: 'fi_FI', alt: 'en' },
-  en: { out: 'english/index.html', base: '../', url: SITE + 'english/', ogLocale: 'en_GB', alt: 'fi' },
+  fi: { out: 'index.html', base: '', url: SITE, ogLocale: 'fi_FI', alt: 'en', pdf: 'Jesse-Makela-CV.pdf' },
+  en: { out: 'english/index.html', base: '../', url: SITE + 'english/', ogLocale: 'en_GB', alt: 'fi', pdf: 'Jesse-Makela-CV-EN.pdf' },
 };
 
 // ---------- 1. Tarkistus: jokaisella kaksikielisellä kentällä on molemmat kielet ----------
@@ -239,6 +240,7 @@ ${o.roles
     altHref: lang === 'fi' ? 'english/' : '../',
     langSwitch: esc(t(ui.langSwitch)),
     printButton: esc(t(ui.printButton)),
+    pdfHref: L.base + L.pdf,
     references: esc(t(ui.references)),
     updated: esc(t(ui.updated)),
     buildDate,
@@ -269,4 +271,42 @@ for (const lang of Object.keys(LANGS)) {
   writeFileSync(out, html);
   const todos = (html.match(/<mark class="todo">/g) || []).length;
   console.log(`✓ ${LANGS[lang].out}${todos ? `  (${todos} TODO-merkintää)` : ''}`);
+}
+
+// ---------- 5. Valmiit PDF-tiedostot Chromella ----------
+// Ohita: node build.mjs --no-pdf. Chromen polun voi antaa CHROME_PATH-muuttujalla.
+function findChrome() {
+  const candidates = [
+    process.env.CHROME_PATH,
+    'C:/Program Files/Google/Chrome/Application/chrome.exe',
+    'C:/Program Files (x86)/Google/Chrome/Application/chrome.exe',
+    'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',
+    'C:/Program Files/Microsoft/Edge/Application/msedge.exe',
+    '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
+    '/usr/bin/google-chrome',
+    '/usr/bin/chromium',
+  ];
+  return candidates.find((c) => c && existsSync(c));
+}
+
+if (process.argv.includes('--no-pdf')) {
+  console.log('– PDF:t ohitettu (--no-pdf)');
+} else {
+  const chrome = findChrome();
+  if (!chrome) {
+    console.warn('! Chromea ei löytynyt, PDF:iä ei päivitetty. Aseta CHROME_PATH tai aja --no-pdf.');
+  } else {
+    for (const lang of Object.keys(LANGS)) {
+      const { out, pdf } = LANGS[lang];
+      const target = join(root, pdf);
+      execFileSync(chrome, [
+        '--headless=new', '--disable-gpu', '--no-pdf-header-footer',
+        '--virtual-time-budget=6000', `--print-to-pdf=${target}`,
+        pathToFileURL(join(root, out)).href,
+      ], { stdio: 'ignore' });
+      const pages = Number((readFileSync(target, 'latin1').match(/\/Count (\d+)/) || [])[1]);
+      const note = pages > 2 ? `  ! ${pages} sivua, tavoite on enintään 2` : `  (${pages} sivua)`;
+      console.log(`✓ ${pdf}${note}`);
+    }
+  }
 }
