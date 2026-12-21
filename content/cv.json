@@ -13,7 +13,7 @@
   },
   "profile": [
     { "fi": "Olen tekniikan kandidaatti LUT-yliopistosta ja opiskelen nyt maisteriohjelmassa Responsible Information Systems Development. Minua kiinnostavat erityisesti tekoäly ja data, käyttäjäkokemus sekä ohjelmistojen laatu.", "en": "I hold a B.Sc. (Tech.) from LUT University and I am now studying in the master's programme Responsible Information Systems Development. I am especially interested in AI and data, user experience and software quality." },
-    { "fi": "Olen käyttänyt tekoälytyökaluja opinnoissani niiden yleistymisestä asti ja arvioin niiden tuottamaa tulosta kriittisesti. Esimerkiksi tämän CV-sivuston rakensin yhdessä tekoälyavustajan kanssa.", "en": "I have used AI tools in my studies since they became widely available, and I evaluate their output critically. For example, I built this CV website together with an AI coding assistant." },
+    { "fi": "Olen käyttänyt tekoälytyökaluja opintojeni tukena siitä asti, kun ne yleistyivät. Olen kiinnostunut tekoäly-ympäristöjen optimoinnista sekä tekoälyn tehokkaasta ja vastuullisesta käytöstä. Pidän myös tärkeänä arvioida niiden tuottamaa tulosta kriittisesti.", "en": "I have used AI tools to support my studies ever since they became widely available. I am interested in optimising AI environments and in using AI efficiently and responsibly. I also consider it important to evaluate their output critically." },
     { "fi": "Haen kesäksi 2027 kesätyötä tai harjoittelua data- ja tekoälytehtävistä, käyttäjäkokemuksen suunnittelusta (UX) tai ohjelmistotestauksesta.", "en": "For summer 2027 I am looking for a summer job or internship in data and AI, user experience (UX) design or software testing." }
   ],
   "projects": [
@@ -43,22 +43,6 @@
         "label": "urn.fi/URN:NBN:fi-fe2025081883123"
       },
       "linkLabel": { "fi": "Lue työ", "en": "Read the thesis (in Finnish)" }
-    },
-    {
-      "name": { "fi": "Tämä CV-sivusto", "en": "This CV website" },
-      "role": { "fi": "Suunnittelin sivuston ja toteutin sen yhdessä tekoälyavustajan kanssa.", "en": "I designed the site and built it together with an AI coding assistant." },
-      "tags": [
-        "Node.js",
-        "HTML",
-        "CSS",
-        "GitHub Actions"
-      ],
-      "outcome": { "fi": "Sisältö päivittyy yhdestä JSON-tiedostosta molemmille kielille ja PDF:iksi yhdellä komennolla.", "en": "One command turns a single JSON file into both language versions and both PDFs." },
-      "link": {
-        "url": "https://github.com/JesseJMakela/CV",
-        "label": "github.com/JesseJMakela/CV"
-      },
-      "linkLabel": { "fi": "Katso koodi", "en": "View the code" }
     }
   ],
   "education": [
