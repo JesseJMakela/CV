@@ -112,6 +112,7 @@
   "organizations": [
     {
       "name": { "fi": "Cluster ry", "en": "Cluster ry" },
+      "period": { "fi": "2024 – nyt", "en": "2024 – present" },
       "roles": [
         {
           "title": { "fi": "Häirintäyhdyshenkilö ja edunvalvontakonsultti", "en": "Harassment Contact Person and Advocacy Consultant" },
@@ -137,6 +138,7 @@
     },
     {
       "name": { "fi": "Ruut ry", "en": "Ruut ry" },
+      "period": { "fi": "2026 – nyt", "en": "2026 – present" },
       "roles": [
         {
           "title": { "fi": "Varapuheenjohtaja", "en": "Vice Chair" },
@@ -150,7 +152,7 @@
     },
     {
       "name": { "fi": "Powi ry", "en": "Powi ry" },
-      "period": { "fi": "2025 –", "en": "2025 –" },
+      "period": { "fi": "2025 – nyt", "en": "2025 – present" },
       "bullets": [
         { "fi": "Toiminta-alueet: vappulehti Hässi, kyykkä ja opiskelijakulttuuri.", "en": "Areas: the May Day magazine Hässi, kyykkä and student culture." }
       ],
