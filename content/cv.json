@@ -27,7 +27,7 @@
         "Docker",
         "Azure (Bicep)"
       ],
-      "outcome": { "fi": "Kehitys on käynnissä.", "en": "Development is in progress." },
+      "outcome": { "fi": "Työn alla. Järjestelmää testataan ensimmäistä kertaa oikeassa turnauksessa tammikuussa 2027.", "en": "Work in progress. The system will be tested in a real tournament for the first time in January 2027." },
       "link": null
     },
     {
@@ -82,7 +82,7 @@
       "org": { "fi": "LUT-yliopisto", "en": "LUT University" },
       "period": { "fi": "9/2026 – 12/2026", "en": "Sep 2026 – Dec 2026" },
       "bullets": [
-        { "fi": "Pidin harjoituksia ja tarkistin harjoitustöitä.", "en": "I ran exercise sessions and graded exercise assignments." },
+        { "fi": "Pidin viikoittain harjoitustunnin ja arvioin lähes 60 harjoitustyötä.", "en": "I ran a weekly exercise session and graded nearly 60 assignments." },
         { "fi": "Opastin opiskelijoita kurssin asioissa.", "en": "I guided students with questions about the course." }
       ]
     },
@@ -114,7 +114,9 @@
         {
           "title": { "fi": "Quality assurance", "en": "Quality assurance" },
           "period": { "fi": "2027", "en": "2027" },
-          "bullets": []
+          "bullets": [
+            { "fi": "Tuen nuorempia aktiiveja, joilla ei vielä ole kokemusta, ja huolehdin, että killan perinteet muistetaan ja niitä kunnioitetaan.", "en": "I support younger volunteers who do not yet have experience and make sure the guild's traditions are remembered and respected." }
+          ]
         },
         {
           "title": { "fi": "Häirintäyhdyshenkilö ja edunvalvontakonsultti", "en": "Harassment Contact Person and Advocacy Consultant" },
@@ -163,7 +165,9 @@
         {
           "title": { "fi": "NKL-vastaava (Nationaali Kyykkä League)", "en": "NKL Coordinator (Nationaali Kyykkä League)" },
           "period": { "fi": "2027", "en": "2027" },
-          "bullets": []
+          "bullets": [
+            { "fi": "Vastaan NKL-kauden 2027 järjestelyistä.", "en": "I am responsible for organising the 2027 NKL season." }
+          ]
         }
       ]
     }
