@@ -217,7 +217,9 @@
     "items": [
       { "fi": "Laulan opiskelijabändi Qlicksissä.", "en": "I sing in the student band Qlicks." },
       { "fi": "Boulderoin.", "en": "I go bouldering." },
-      { "fi": "Pelaan videopelejä ja käyn LAN-tapahtumissa, nykyään myös järjestän niitä.", "en": "I play video games and go to LAN parties, and these days I also organise them." }
+      { "fi": "Pelaan videopelejä.", "en": "I play video games." },
+      { "fi": "Pelaan kyykkää.", "en": "I play kyykkä, a traditional Finnish throwing game." },
+      { "fi": "Olen aktiivisesti mukana opiskelijajärjestötoiminnassa.", "en": "I am actively involved in student organisations." }
     ],
     "photoAlt": { "fi": "Jesse laulaa mikrofoniin Qlicks-bändin keikalla", "en": "Jesse singing into a microphone at a Qlicks gig" }
   }
