@@ -40,9 +40,9 @@
   --s-2: .5rem;
   --s-3: .75rem;
   --s-4: 1rem;
-  --s-5: 1.5rem;
-  --s-6: 2rem;
-  --s-7: 3rem;
+  --s-5: 1.25rem;
+  --s-6: 1.5rem;
+  --s-7: 2.25rem;
   --s-8: 4rem;
 
   --radius: 10px;
@@ -56,7 +56,7 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--text);
-  font: 400 1rem/1.6 var(--font-body);
+  font: 400 1rem/1.5 var(--font-body);
 }
 img { max-width: 100%; height: auto; display: block; }
 h1, h2, h3, h4 { margin: 0; line-height: 1.2; }
@@ -176,7 +176,7 @@ mark.todo {
 .section--profile p { font-size: 1.0625rem; max-width: 65ch; }
 
 /* ---------- Projektit ---------- */
-.projects { display: grid; gap: var(--s-4); }
+.projects { display: grid; gap: var(--s-4); align-items: start; }
 .project {
   background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
   border-top: 4px solid var(--blue-500); padding: var(--s-5);
@@ -198,7 +198,7 @@ mark.todo {
 }
 
 /* ---------- Aikajana (koulutus, työ, luottamustehtävät) ---------- */
-.timeline { display: grid; gap: var(--s-5); border-left: 2px solid var(--line); padding-left: var(--s-5); }
+.timeline { display: grid; gap: var(--s-4); border-left: 2px solid var(--line); padding-left: var(--s-5); }
 .entry { position: relative; }
 .entry::before {
   content: ""; position: absolute; left: calc(-1 * var(--s-5) - 7px); top: .4em;
@@ -210,14 +210,14 @@ mark.todo {
 .entry__title { font: 700 1.0625rem/1.35 var(--font-display); }
 .entry__period { margin: 0; font: 500 .8125rem/1.6 var(--font-mono); color: var(--muted); white-space: nowrap; }
 .entry__org { margin: var(--s-1) 0 var(--s-2); color: var(--blue-700); font-weight: 600; }
-.entry__list { padding-left: 1.1rem; display: grid; gap: var(--s-1); }
+.entry__list { padding-left: 1.1rem; display: grid; gap: 0; }
 .entry__list li::marker { color: var(--blue-500); }
 
 /* ---------- Opiskelijajärjestöt: järjestö otsikkona, roolit alla ---------- */
 .orgs { display: grid; gap: var(--s-6); }
 .org__name { font: 700 1.25rem/1.3 var(--font-display); color: var(--gray-900); }
 .org > .entry__list { margin: var(--s-2) 0 0; }
-.org .timeline { margin-top: var(--s-4); gap: var(--s-4); }
+.org .timeline { margin-top: var(--s-3); gap: var(--s-3); }
 .org .entry__list { margin-top: var(--s-2); }
 
 /* ---------- Sivupalsta ---------- */

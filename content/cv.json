@@ -12,8 +12,7 @@
     "photoAlt": { "fi": "Jesse Mäkelä hymyilee mustassa Cluster-collegepaidassa", "en": "Jesse Mäkelä smiling in a black Cluster sweatshirt" }
   },
   "profile": [
-    { "fi": "Olen tekniikan kandidaatti LUT-yliopistosta, ja opiskelen nyt maisteriohjelmassa Responsible Information Systems Development.", "en": "I hold a B.Sc. (Tech.) from LUT University and I am now studying in the master's programme Responsible Information Systems Development." },
-    { "fi": "Kandidaatintyössäni tutkin, miten pelimoottorin vaihto vaikutti Counter-Striken käyttäjäkokemukseen. Maisteriopinnoissa keskityn ohjelmistojen mallintamiseen, käyttäjäkokemuksen suunnitteluun ja vastuulliseen tietojärjestelmäkehitykseen.", "en": "In my bachelor's thesis I studied how changing the game engine affected the user experience of Counter-Strike. In my master's studies I focus on software modelling, user experience design and responsible information systems development." },
+    { "fi": "Olen tekniikan kandidaatti LUT-yliopistosta ja opiskelen nyt maisteriohjelmassa Responsible Information Systems Development, jossa keskityn ohjelmistojen mallintamiseen, käyttäjäkokemuksen suunnitteluun ja vastuulliseen tietojärjestelmäkehitykseen.", "en": "I hold a B.Sc. (Tech.) from LUT University and I am now studying in the master's programme Responsible Information Systems Development, focusing on software modelling, user experience design and responsible information systems development." },
     { "fi": "Olen käyttänyt tekoälytyökaluja opintojeni tukena siitä lähtien, kun ne tulivat laajasti saataville. Siksi kutsun itseäni AI-natiiviksi. Tiedän kuitenkin, että tekoäly on vain työkalu: sen hyödyt riippuvat käyttäjän osaamisesta ja kyvystä arvioida tuloksia kriittisesti.", "en": "I have used AI tools to support my studies ever since they became widely available, which is why I call myself AI-native. I also know that AI is only as effective as the person using it, so I always evaluate its output critically." },
     { "fi": "Haen kesätyötä tai harjoittelua kesäksi 2027 web- ja backend-kehityksen, testauksen, datan ja tekoälyn tai käyttäjäkokemuksen suunnittelun (UX) tehtävistä.", "en": "I am looking for a summer job or internship for summer 2027 in web or backend development, testing, data and AI, or user experience (UX) design." }
   ],
@@ -62,7 +61,7 @@
       "org": { "fi": "LUT-yliopisto", "en": "LUT University" },
       "period": { "fi": "2023 – 2025", "en": "2023 – 2025" },
       "details": [
-        { "fi": "180 op. Kandidaatintyö valmistui 8/2025 (ks. Projektit).", "en": "180 ECTS. Bachelor's thesis completed in August 2025 (see Projects)." }
+        { "fi": "180 op. Kandidaatintyö valmistui 8/2025.", "en": "180 ECTS. Bachelor's thesis completed in August 2025." }
       ]
     },
     {
@@ -106,8 +105,7 @@
       "bullets": [
         { "fi": "Palvelin asiakkaita kassalla, infopisteessä ja myymälässä.", "en": "I served customers at the checkout, the information desk and on the shop floor." },
         { "fi": "Opin myymälän järjestelmät nopeasti ja toimin oma-aloitteisesti.", "en": "I learned the store's systems quickly and worked on my own initiative." },
-        { "fi": "Sain asiakaspalvelustani kiitettävää palautetta.", "en": "I received excellent feedback on my customer service." },
-        { "fi": "Ratkaisin ongelmatilanteita ja pyysin tarvittaessa apua.", "en": "I solved problem situations and asked for help when needed." }
+        { "fi": "Sain asiakaspalvelustani kiitettävää palautetta ja ratkaisin ongelmatilanteita.", "en": "I received excellent feedback on my customer service and resolved problem situations." }
       ]
     }
   ],
@@ -116,8 +114,13 @@
       "name": { "fi": "Cluster ry", "en": "Cluster ry" },
       "roles": [
         {
+          "title": { "fi": "Häirintäyhdyshenkilö ja edunvalvontakonsultti", "en": "Harassment Contact Person and Advocacy Consultant" },
+          "period": { "fi": "2026", "en": "2026" },
+          "bullets": []
+        },
+        {
           "title": { "fi": "Edunvalvonta- ja kurssipalautevastaava", "en": "Advocacy and Course Feedback Officer" },
-          "period": { "fi": "2025 – 2026", "en": "2025 – 2026" },
+          "period": { "fi": "2025", "en": "2025" },
           "bullets": [
             { "fi": "Valvoin Lappeenrannan tietotekniikan opiskelijoiden etua.", "en": "I represented the interests of software engineering students in Lappeenranta." },
             { "fi": "Keräsin ja analysoin kurssipalautetta yhdessä opiskelijoiden ja opetushenkilökunnan kanssa.", "en": "I collected and analysed course feedback together with students and teaching staff." }
@@ -125,7 +128,7 @@
         },
         {
           "title": { "fi": "Hallituksen jäsen, EI-sektori", "en": "Board member, EI sector" },
-          "period": { "fi": "2024 – 2025", "en": "2024 – 2025" },
+          "period": { "fi": "2024", "en": "2024" },
           "bullets": [
             { "fi": "Järjestin hallituksessa matalan kynnyksen tapahtumia opiskelijoille, kuten sitsejä ja kiltahuoneen kahvitilaisuuksia.", "en": "As a board member I organised low-threshold events for students, such as sitsit dinner parties and guild room coffee events." }
           ]
