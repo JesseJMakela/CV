@@ -115,6 +115,11 @@
       "period": { "fi": "2024 – nyt", "en": "2024 – present" },
       "roles": [
         {
+          "title": { "fi": "Quality assurance", "en": "Quality assurance" },
+          "period": { "fi": "2027", "en": "2027" },
+          "bullets": []
+        },
+        {
           "title": { "fi": "Häirintäyhdyshenkilö ja edunvalvontakonsultti", "en": "Harassment Contact Person and Advocacy Consultant" },
           "period": { "fi": "2026", "en": "2026" },
           "bullets": []
@@ -142,6 +147,7 @@
       "roles": [
         {
           "title": { "fi": "Varapuheenjohtaja", "en": "Vice Chair" },
+          "current": false,
           "period": { "fi": "2026", "en": "2026" },
           "bullets": [
             { "fi": "Vastasin Haalarilan.it-tapahtuman pääjärjestelyistä. Osallistujia oli lähes 200.", "en": "I was in charge of the main arrangements for the Haalarilan.it LAN party, with almost 200 participants." },

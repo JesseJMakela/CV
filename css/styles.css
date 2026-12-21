@@ -206,6 +206,8 @@ mark.todo {
   background: var(--surface); border: 2px solid var(--blue-500);
 }
 .entry:first-child::before { background: var(--blue-500); }
+/* Päättynyt rooli: ontto piste, vaikka se olisi järjestön ainoa */
+.entry.entry--ended::before { background: var(--surface); }
 .entry__head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 var(--s-4); align-items: baseline; }
 .entry__title { font: 700 1.0625rem/1.35 var(--font-display); }
 .entry__period { margin: 0; font: 500 .8125rem/1.6 var(--font-mono); color: var(--muted); white-space: nowrap; }

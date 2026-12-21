@@ -172,7 +172,7 @@ ${cv.organizations
     <div class="timeline">
 ${o.roles
   .map(
-    (r) => `      <div class="entry">
+    (r) => `      <div class="entry${r.current === false ? ' entry--ended' : ''}">
         <div class="entry__head">
           <h4 class="entry__title">${text(t(r.title))}</h4>
           <p class="entry__period">${text(t(r.period))}</p>
