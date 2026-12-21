@@ -78,7 +78,7 @@
   ],
   "work": [
     {
-      "title": { "fi": "Opetusassistentti, Ohjelmoinnin perusteet", "en": "Teaching Assistant, Programming Fundamentals" },
+      "title": { "fi": "Opetusassistentti, Ohjelmoinnin perusteet (Python)", "en": "Teaching Assistant, Programming Fundamentals (Python)" },
       "org": { "fi": "LUT-yliopisto", "en": "LUT University" },
       "period": { "fi": "9/2026 – 12/2026", "en": "Sep 2026 – Dec 2026" },
       "bullets": [
@@ -197,7 +197,7 @@
         "GitHub",
         "React",
         "Node.js",
-        { "fi": "tekoälyavustajat", "en": "AI coding assistants" }
+        "Claude"
       ]
     },
     {
