@@ -124,7 +124,7 @@ ${cv.projects
       : '';
     return `  <article class="project">
     <h3 class="project__name">${esc(t(pr.name))}</h3>
-    <p>${text(t(pr.description))}</p>
+    ${pr.description ? `<p>${text(t(pr.description))}</p>` : ''}
     <dl class="project__meta">
       <div><dt>${esc(t(ui.roleLabel))}</dt><dd>${text(t(pr.role))}</dd></div>
       <div><dt>${esc(t(ui.outcomeLabel))}</dt><dd>${text(t(pr.outcome))}</dd></div>

@@ -286,13 +286,13 @@ mark.todo {
    build.mjs tekee tästä valmiit PDF-tiedostot.
    ========================================================= */
 @media print {
-  @page { size: A4; margin: 11mm 13mm 12mm; }
+  @page { size: A4; margin: 9mm 12mm 10mm; }
 
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   html, body { background: #fff !important; }
-  body { font: 10pt/1.35 var(--font-body); color: var(--gray-900); }
+  body { font: 10pt/1.3 var(--font-body); color: var(--gray-900); }
 
-  .topbar, .skip-link, .hero__cta, .status__cursor, .interests__photo { display: none !important; }
+  .topbar, .skip-link, .hero__cta, .status, .interests__photo { display: none !important; }
 
   .wrap { max-width: none; padding: 0; }
   a { color: inherit; text-decoration: none; }
@@ -302,7 +302,7 @@ mark.todo {
   .hero { background: none; border: 0; }
   .hero__inner {
     display: flex; align-items: center; gap: 6mm;
-    padding: 4.5mm 6mm; border-radius: 3mm;
+    padding: 4mm 6mm; border-radius: 3mm;
     background-color: var(--blue-500);
     background-image:
       linear-gradient(rgba(255,255,255,.07) 1px, transparent 1px),
@@ -333,7 +333,7 @@ mark.todo {
 
   /* ---------- Osiot ---------- */
   .layout, .layout__main, .layout__side { display: block; padding: 0; }
-  .section { margin-top: 4mm; }
+  .section { margin-top: 3.5mm; }
   .section--side { background: none; border: 0; border-radius: 0; padding: 0; }
   .section__title, .section--side .section__title {
     display: flex; align-items: center; gap: 2.5mm;
@@ -351,7 +351,7 @@ mark.todo {
   /* ---------- Projektit ---------- */
   .projects { display: block; }
   .project {
-    margin-bottom: 2mm; padding: 2mm 4mm; break-inside: avoid;
+    margin-bottom: 1.8mm; padding: 1.8mm 4mm; break-inside: avoid;
     background: var(--gray-50); border: 0; border-left: .9mm solid var(--blue-500); border-radius: 0 2mm 2mm 0;
   }
   .project__name { font-size: 10.5pt; margin-bottom: .8mm; color: var(--gray-900); }
@@ -367,7 +367,7 @@ mark.todo {
   .tag { font-size: 7.5pt; padding: .7mm 1.6mm; border-width: .25mm .25mm .6mm; border-radius: 1mm; background: #fff; }
 
   /* ---------- Aikajana ---------- */
-  .timeline { gap: 2mm; margin-left: 1.6mm; border-left: .4mm solid var(--gray-200); padding-left: 4mm; }
+  .timeline { gap: 1.6mm; margin-left: 1.6mm; border-left: .4mm solid var(--gray-200); padding-left: 4mm; }
   .entry { break-inside: avoid; }
   .entry::before { left: calc(-4mm - 1.5mm); top: .45em; width: 2.6mm; height: 2.6mm; border-width: .45mm; border-radius: .5mm; }
   .entry__title { font-size: 10.5pt; }
@@ -384,7 +384,7 @@ mark.todo {
 
   /* ---------- Taidot, kielet, vapaa-aika riveinä ---------- */
   .side__label {
-    display: inline-block; min-width: 42mm; margin: 0;
+    display: inline-block; min-width: 34mm; margin: 0;
     font-size: 7.5pt; color: var(--blue-700);
   }
   .side__label:not(:first-of-type) { margin-top: 1mm; }
@@ -406,7 +406,7 @@ mark.todo {
   mark.todo { background: #FFF1B8; }
 
   /* ---------- Alaosa ---------- */
-  .footer { border: 0; background: none; margin-top: 4mm; }
+  .footer { border: 0; background: none; margin-top: 3mm; }
   .footer__inner { padding: 2mm 0 0; border-top: .3mm solid var(--gray-200); color: var(--gray-600); font-size: 8.5pt; }
 
   h2, h3, h4 { break-after: avoid; }

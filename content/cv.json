@@ -12,9 +12,9 @@
     "photoAlt": { "fi": "Jesse Mäkelä hymyilee mustassa Cluster-collegepaidassa", "en": "Jesse Mäkelä smiling in a black Cluster sweatshirt" }
   },
   "profile": [
-    { "fi": "Olen tekniikan kandidaatti LUT-yliopistosta ja opiskelen nyt maisteriohjelmassa Responsible Information Systems Development, jossa keskityn ohjelmistojen mallintamiseen, käyttäjäkokemuksen suunnitteluun ja vastuulliseen tietojärjestelmäkehitykseen.", "en": "I hold a B.Sc. (Tech.) from LUT University and I am now studying in the master's programme Responsible Information Systems Development, focusing on software modelling, user experience design and responsible information systems development." },
-    { "fi": "Olen käyttänyt tekoälytyökaluja opintojeni tukena siitä lähtien, kun ne tulivat laajasti saataville. Siksi kutsun itseäni AI-natiiviksi. Tiedän kuitenkin, että tekoäly on vain työkalu: sen hyödyt riippuvat käyttäjän osaamisesta ja kyvystä arvioida tuloksia kriittisesti.", "en": "I have used AI tools to support my studies ever since they became widely available, which is why I call myself AI-native. I also know that AI is only as effective as the person using it, so I always evaluate its output critically." },
-    { "fi": "Haen kesätyötä tai harjoittelua kesäksi 2027 web- ja backend-kehityksen, testauksen, datan ja tekoälyn tai käyttäjäkokemuksen suunnittelun (UX) tehtävistä.", "en": "I am looking for a summer job or internship for summer 2027 in web or backend development, testing, data and AI, or user experience (UX) design." }
+    { "fi": "Olen tekniikan kandidaatti LUT-yliopistosta ja opiskelen nyt maisteriohjelmassa Responsible Information Systems Development. Ohjelmoin pääasiassa Pythonilla, ja minua kiinnostavat erityisesti tekoäly ja data, käyttäjäkokemus sekä ohjelmistojen laatu.", "en": "I hold a B.Sc. (Tech.) from LUT University and I am now studying in the master's programme Responsible Information Systems Development. I program mainly in Python, and I am especially interested in AI and data, user experience and software quality." },
+    { "fi": "Olen käyttänyt tekoälytyökaluja opinnoissani niiden yleistymisestä asti ja arvioin niiden tuottamaa tulosta kriittisesti. Esimerkiksi tämän CV-sivuston rakensin yhdessä tekoälyavustajan kanssa.", "en": "I have used AI tools in my studies since they became widely available, and I evaluate their output critically. For example, I built this CV website together with an AI coding assistant." },
+    { "fi": "Haen kesäksi 2027 kesätyötä tai harjoittelua data- ja tekoälytehtävistä, käyttäjäkokemuksen suunnittelusta (UX) tai ohjelmistotestauksesta.", "en": "For summer 2027 I am looking for a summer job or internship in data and AI, user experience (UX) design or software testing." }
   ],
   "projects": [
     {
@@ -32,7 +32,6 @@
     },
     {
       "name": { "fi": "Kandidaatintyö: Pelimoottorin vaihdon vaikutus käyttäjäkokemukseen, case Counter-Strike", "en": "Bachelor's thesis: The effect of a game engine change on user experience, case Counter-Strike" },
-      "description": { "fi": "Tutkin, miten Counter-Striken siirtyminen uuteen pelimoottoriin vaikutti pelaajien käyttäjäkokemukseen.", "en": "I studied how Counter-Strike's move to a new game engine affected the players' user experience." },
       "role": { "fi": "Tekijä, LUT-yliopisto 2025", "en": "Author, LUT University 2025" },
       "tags": [
         "UX",
@@ -44,6 +43,22 @@
         "label": "urn.fi/URN:NBN:fi-fe2025081883123"
       },
       "linkLabel": { "fi": "Lue työ", "en": "Read the thesis (in Finnish)" }
+    },
+    {
+      "name": { "fi": "Tämä CV-sivusto", "en": "This CV website" },
+      "role": { "fi": "Suunnittelin sivuston ja toteutin sen yhdessä tekoälyavustajan kanssa.", "en": "I designed the site and built it together with an AI coding assistant." },
+      "tags": [
+        "Node.js",
+        "HTML",
+        "CSS",
+        "GitHub Actions"
+      ],
+      "outcome": { "fi": "Sisältö päivittyy yhdestä JSON-tiedostosta molemmille kielille ja PDF:iksi yhdellä komennolla.", "en": "One command turns a single JSON file into both language versions and both PDFs." },
+      "link": {
+        "url": "https://github.com/JesseJMakela/CV",
+        "label": "github.com/JesseJMakela/CV"
+      },
+      "linkLabel": { "fi": "Katso koodi", "en": "View the code" }
     }
   ],
   "education": [
@@ -66,11 +81,9 @@
     },
     {
       "degree": { "fi": "Varusmiespalvelus, johtajakoulutus", "en": "Military service, leadership training" },
-      "org": { "fi": "Utin jääkärirykmentti", "en": "Utti Jaeger Regiment" },
+      "org": { "fi": "Utin jääkärirykmentti, viestikeskusalikersantti", "en": "Utti Jaeger Regiment, Corporal (communications centre)" },
       "period": { "fi": "8/2022 – 8/2023", "en": "Aug 2022 – Aug 2023" },
-      "details": [
-        { "fi": "Viestikeskusalikersantti.", "en": "Corporal, communications centre." }
-      ]
+      "details": []
     },
     {
       "degree": { "fi": "Ylioppilastutkinto", "en": "Matriculation examination" },
@@ -173,13 +186,18 @@
   ],
   "skills": [
     {
-      "label": { "fi": "Ohjelmointikielet", "en": "Programming languages" },
+      "label": { "fi": "Ohjelmointi, aktiivinen", "en": "Programming, active" },
       "items": [
-        "Python",
+        "Python"
+      ]
+    },
+    {
+      "label": { "fi": "Ohjelmointi, perusteet", "en": "Programming, basics" },
+      "items": [
         "TypeScript",
-        "Java",
         "JavaScript",
         "SQL",
+        "Java",
         "HTML",
         "CSS",
         "C",
@@ -189,13 +207,13 @@
     {
       "label": { "fi": "Teknologiat ja työkalut", "en": "Technologies and tools" },
       "items": [
-        "React",
-        "Node.js",
         "Docker",
-        "Azure (Bicep)",
+        "Azure (Bicep, IaC)",
+        "GitHub Actions",
         "Git",
         "GitHub",
-        "VS Code",
+        "React",
+        "Node.js",
         { "fi": "tekoälyavustajat", "en": "AI coding assistants" }
       ]
     },
@@ -203,9 +221,10 @@
       "label": { "fi": "Kiinnostuksen kohteet", "en": "Areas of interest" },
       "items": [],
       "itemsText": [
-        { "fi": "ohjelmistojen mallintaminen", "en": "software modelling" },
+        { "fi": "tekoäly ja data", "en": "AI and data" },
         { "fi": "käyttäjäkokemuksen suunnittelu", "en": "user experience design" },
-        { "fi": "tekoäly ja data", "en": "AI and data" }
+        { "fi": "ohjelmistojen laatu ja testaus", "en": "software quality and testing" },
+        { "fi": "ohjelmistojen mallintaminen", "en": "software modelling" }
       ]
     }
   ],
@@ -217,6 +236,10 @@
     {
       "name": { "fi": "Englanti", "en": "English" },
       "level": { "fi": "erinomainen", "en": "excellent" }
+    },
+    {
+      "name": { "fi": "Ruotsi", "en": "Swedish" },
+      "level": { "fi": "tyydyttävä", "en": "satisfactory" }
     }
   ],
   "interests": {
