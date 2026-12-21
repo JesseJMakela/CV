@@ -194,12 +194,13 @@
       ]
     },
     {
-      "label": { "fi": "Menetelmät", "en": "Methods" },
+      "label": { "fi": "Kiinnostuksen kohteet", "en": "Areas of interest" },
       "items": [],
       "itemsText": [
         { "fi": "ohjelmistojen mallintaminen", "en": "software modelling" },
         { "fi": "käyttäjäkokemuksen suunnittelu", "en": "user experience design" },
-        { "fi": "tutkimusmenetelmät", "en": "research methods" }
+        { "fi": "tekoäly-ympäristöt", "en": "AI environments" },
+        { "fi": "data", "en": "data" }
       ]
     }
   ],
